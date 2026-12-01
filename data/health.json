@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:40Z",
+ "updated": "2026-12-01T00:02Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -33,11 +33,6 @@
      "l": ""
     },
     {
-     "t": "Global Strategic Alliances Intern",
-     "u": "https://careers.bcg.com/global/en/job/64799/Global-Strategic-Alliances-Intern",
-     "l": ""
-    },
-    {
      "t": "Intern, Türkiye",
      "u": "https://careers.bcg.com/global/en/job/59759/Intern-Türkiye",
      "l": ""
@@ -50,6 +45,11 @@
     {
      "t": "HR Recruiting Intern",
      "u": "https://careers.bcg.com/global/en/job/64403/HR-Recruiting-Intern",
+     "l": ""
+    },
+    {
+     "t": "Global Strategic Alliances Intern",
+     "u": "https://careers.bcg.com/global/en/job/64799/Global-Strategic-Alliances-Intern",
      "l": ""
     },
     {
@@ -166,9 +166,24 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 209,
+   "raw": 207,
    "matched": 7,
    "sample": [
+    {
+     "t": "(Junior) Consultant (all genders) - bewirb dich bis zum 15. Januar 2027",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000164380357",
+     "l": "Munich, de"
+    },
+    {
+     "t": "Transactions and Investor Services practice (m/f/d)",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000164331809",
+     "l": "Stockholm, se"
+    },
+    {
+     "t": "Paid Media Expert (all genders)",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000164249090",
+     "l": "Munich, de"
+    },
     {
      "t": "Expert Global Marketing & Communications - Sales Support (all genders)",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000164002629",
@@ -228,21 +243,6 @@
      "t": "2027年・2028年卒新卒通年採用　Junior Consultant",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000162336234",
      "l": "Tokyo, jp"
-    },
-    {
-     "t": "Marketing Administrator",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000162328440",
-     "l": "London, gb"
-    },
-    {
-     "t": "Praktikum Bereich Global Corporate Communications & PR (all genders)",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000162096189",
-     "l": "Munich, de"
-    },
-    {
-     "t": "Talent Acquisition Specialist",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000162011979",
-     "l": "Riyadh, sa"
     }
    ]
   },
@@ -272,13 +272,13 @@
      "l": ""
     },
     {
-     "t": "EY Parthenon: Manager M&A sector Financiero",
-     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Manager-M&A-sector-Financiero-M-28020/1437136233/",
+     "t": "EY Parthenon: Consultor/a Senior Valoraciones RICS (Transaction Real Estate)",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Consultora-Senior-Valoraciones-RICS-%28Transaction-Real-Estate%29-M-28003/1449981533/",
      "l": ""
     },
     {
-     "t": "EY Parthenon: Consultor/a Senior Valoraciones RICS (Transaction Real Estate)",
-     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Consultora-Senior-Valoraciones-RICS-%28Transaction-Real-Estate%29-M-28003/1449981533/",
+     "t": "EY Parthenon: Manager M&A sector Financiero",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Manager-M&A-sector-Financiero-M-28020/1437136233/",
      "l": ""
     },
     {
