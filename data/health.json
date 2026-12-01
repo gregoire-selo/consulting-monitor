@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:02Z",
+ "updated": "2026-12-01T09:55Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -33,6 +33,11 @@
      "l": ""
     },
     {
+     "t": "Global Strategic Alliances Intern",
+     "u": "https://careers.bcg.com/global/en/job/64799/Global-Strategic-Alliances-Intern",
+     "l": ""
+    },
+    {
      "t": "Intern, Türkiye",
      "u": "https://careers.bcg.com/global/en/job/59759/Intern-Türkiye",
      "l": ""
@@ -48,23 +53,18 @@
      "l": ""
     },
     {
-     "t": "Global Strategic Alliances Intern",
-     "u": "https://careers.bcg.com/global/en/job/64799/Global-Strategic-Alliances-Intern",
-     "l": ""
-    },
-    {
      "t": "Delivery AI Science Intern",
      "u": "https://careers.bcg.com/global/en/job/56428/Delivery-AI-Science-Intern",
      "l": ""
     },
     {
-     "t": "Delivery AI ​Engineer​ing Intern",
-     "u": "https://careers.bcg.com/global/en/job/56340/Delivery-AI-​Engineer​ing-Intern",
+     "t": "Intern—Employer Branding (all genders)",
+     "u": "https://careers.bcg.com/global/en/job/60266/Intern—Employer-Branding-all-genders",
      "l": ""
     },
     {
-     "t": "Intern—Employer Branding (all genders)",
-     "u": "https://careers.bcg.com/global/en/job/60266/Intern—Employer-Branding-all-genders",
+     "t": "Delivery AI ​Engineer​ing Intern",
+     "u": "https://careers.bcg.com/global/en/job/56340/Delivery-AI-​Engineer​ing-Intern",
      "l": ""
     },
     {
@@ -166,9 +166,14 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 207,
+   "raw": 208,
    "matched": 7,
    "sample": [
+    {
+     "t": "Senior Expert Digital Workplace Asset & License Management",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000164515073",
+     "l": "Munich, de"
+    },
     {
      "t": "(Junior) Consultant (all genders) - bewirb dich bis zum 15. Januar 2027",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000164380357",
@@ -238,11 +243,6 @@
      "t": "Senior Specialist, Debtor and Receivables Controlling",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000163183529",
      "l": "Kuala Lumpur, my"
-    },
-    {
-     "t": "2027年・2028年卒新卒通年採用　Junior Consultant",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000162336234",
-     "l": "Tokyo, jp"
     }
    ]
   },
@@ -272,13 +272,13 @@
      "l": ""
     },
     {
-     "t": "EY Parthenon: Consultor/a Senior Valoraciones RICS (Transaction Real Estate)",
-     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Consultora-Senior-Valoraciones-RICS-%28Transaction-Real-Estate%29-M-28003/1449981533/",
+     "t": "EY Parthenon: Manager M&A sector Financiero",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Manager-M&A-sector-Financiero-M-28020/1437136233/",
      "l": ""
     },
     {
-     "t": "EY Parthenon: Manager M&A sector Financiero",
-     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Manager-M&A-sector-Financiero-M-28020/1437136233/",
+     "t": "EY Parthenon: Consultor/a Senior Valoraciones RICS (Transaction Real Estate)",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Consultora-Senior-Valoraciones-RICS-%28Transaction-Real-Estate%29-M-28003/1449981533/",
      "l": ""
     },
     {
@@ -406,8 +406,23 @@
    "verified": true,
    "status": "ok",
    "raw": 25,
-   "matched": 1,
+   "matched": 0,
    "sample": [
+    {
+     "t": "Working Student – Office Support",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4542?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "Full-Stack Engineer (m/w/d)",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4504?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "AI Engineer - AI Lab (m/w/d)",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4304?c=simon-kucher",
+     "l": ""
+    },
     {
      "t": "Manager and Senior Manager",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4255?c=simon-kucher",
@@ -466,21 +481,6 @@
     {
      "t": "Associate Consultant 2027",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4530?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Life Sciences Summer 2027 Internship",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4529?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Working Student - Global Brand Communication (m/f/d)",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4525?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Office Manager in Teilzeit (m/w/d)",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4524?c=simon-kucher",
      "l": ""
     }
    ]
