@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:55Z",
+ "updated": "2026-12-02T08:54Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -133,14 +133,9 @@
    "source": 0,
    "verified": false,
    "status": "ok",
-   "raw": 2,
+   "raw": 1,
    "matched": 0,
    "sample": [
-    {
-     "t": "Skip to Main Content",
-     "u": "https://www.kearney.com/careers/job-search#main-content",
-     "l": ""
-    },
     {
      "t": "Search jobs",
      "u": "https://kearney.recsolu.com/job_boards/1",
@@ -253,7 +248,7 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 44,
+   "raw": 43,
    "matched": 0,
    "sample": [
     {
@@ -409,6 +404,16 @@
    "matched": 0,
    "sample": [
     {
+     "t": "Consultant – Life Sciences & Healthcare",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4544?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "Intern/Associate Consultant - Life Sciences & Healthcare",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4543?c=simon-kucher",
+     "l": ""
+    },
+    {
      "t": "Working Student – Office Support",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4542?c=simon-kucher",
      "l": ""
@@ -471,16 +476,6 @@
     {
      "t": "AI Engineer (with German and English)",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4532?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Associate Consultant / Internship 2027",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4531?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Associate Consultant 2027",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4530?c=simon-kucher",
      "l": ""
     }
    ]
@@ -671,8 +666,8 @@
      "l": "Frankfurt / Main, Germany"
     },
     {
-     "t": "Paris - Stagiaire assistant équipes conseil (H/F)",
-     "u": "https://advancy.recruitee.com/o/paris-stagiaire-assistant-equipes-conseil-hf",
+     "t": "Paris - Stagiaire assistant équipes conseil (H/F) de janvier à mai 2027",
+     "u": "https://advancy.recruitee.com/o/paris-stagiaire-assistant-equipes-conseil-hf-de-janvier-a-mai-2027",
      "l": "Paris, France"
     },
     {
