@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:54Z",
+ "updated": "2026-12-02T16:45Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -33,11 +33,6 @@
      "l": ""
     },
     {
-     "t": "Global Strategic Alliances Intern",
-     "u": "https://careers.bcg.com/global/en/job/64799/Global-Strategic-Alliances-Intern",
-     "l": ""
-    },
-    {
      "t": "Intern, Türkiye",
      "u": "https://careers.bcg.com/global/en/job/59759/Intern-Türkiye",
      "l": ""
@@ -50,6 +45,11 @@
     {
      "t": "HR Recruiting Intern",
      "u": "https://careers.bcg.com/global/en/job/64403/HR-Recruiting-Intern",
+     "l": ""
+    },
+    {
+     "t": "Global Strategic Alliances Intern",
+     "u": "https://careers.bcg.com/global/en/job/64799/Global-Strategic-Alliances-Intern",
      "l": ""
     },
     {
@@ -161,9 +161,39 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 208,
+   "raw": 210,
    "matched": 7,
    "sample": [
+    {
+     "t": "Paid Media Expert (all genders)",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000164809320",
+     "l": "Berlin, de"
+    },
+    {
+     "t": "PhD Event 2027",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000164801419",
+     "l": "Amsterdam, nl"
+    },
+    {
+     "t": "Bite of Berger 2027",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000164798019",
+     "l": "Amsterdam, nl"
+    },
+    {
+     "t": "Experienced Management Consultant (C/SC/PM) (m/f/d)",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000164755389",
+     "l": "Stockholm, se"
+    },
+    {
+     "t": "Transactions and Investor Services practice (m/f/d)",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000164755008",
+     "l": "Stockholm, se"
+    },
+    {
+     "t": "Junior Consultant (m/f/d)",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000164753380",
+     "l": "Stockholm, se"
+    },
     {
      "t": "Senior Expert Digital Workplace Asset & License Management",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000164515073",
@@ -172,16 +202,6 @@
     {
      "t": "(Junior) Consultant (all genders) - bewirb dich bis zum 15. Januar 2027",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000164380357",
-     "l": "Munich, de"
-    },
-    {
-     "t": "Transactions and Investor Services practice (m/f/d)",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000164331809",
-     "l": "Stockholm, se"
-    },
-    {
-     "t": "Paid Media Expert (all genders)",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000164249090",
      "l": "Munich, de"
     },
     {
@@ -218,26 +238,6 @@
      "t": "MBA Summer Associates (all genders)",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000163650310",
      "l": "Munich, de"
-    },
-    {
-     "t": "Be Inspired - Female Mentorship Program 2027",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000163627429",
-     "l": "Amsterdam, nl"
-    },
-    {
-     "t": "(Senior) Consultant/Project Manager Financial Services (all genders)",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000163462910",
-     "l": "Munich, de"
-    },
-    {
-     "t": "Principal- People & Organization",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000163383595",
-     "l": "Riyadh, sa"
-    },
-    {
-     "t": "Senior Specialist, Debtor and Receivables Controlling",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000163183529",
-     "l": "Kuala Lumpur, my"
     }
    ]
   },
