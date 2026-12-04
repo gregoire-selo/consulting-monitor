@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:58Z",
+ "updated": "2026-12-04T10:37Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -171,7 +171,7 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 209,
+   "raw": 208,
    "matched": 6,
    "sample": [
     {
@@ -302,13 +302,13 @@
      "l": ""
     },
     {
-     "t": "Manager - Financial Diligence - EY-Parthenon London",
-     "u": "https://careers.ey.com/ey/job/London-Manager-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1460694533/",
+     "t": "Assistant Director - Financial Diligence - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Assistant-Director-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1408296533/",
      "l": ""
     },
     {
-     "t": "Assistant Director - Financial Diligence - EY-Parthenon London",
-     "u": "https://careers.ey.com/ey/job/London-Assistant-Director-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1408296533/",
+     "t": "Manager - Financial Diligence - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Manager-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1460694533/",
      "l": ""
     },
     {
