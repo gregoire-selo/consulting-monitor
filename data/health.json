@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:37Z",
+ "updated": "2026-12-04T19:41Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -20,7 +20,7 @@
    "verified": false,
    "status": "ok",
    "raw": 10,
-   "matched": 2,
+   "matched": 1,
    "sample": [
     {
      "t": "IT Service Intern",
@@ -38,13 +38,18 @@
      "l": ""
     },
     {
+     "t": "HR Recruiting Intern",
+     "u": "https://careers.bcg.com/global/en/job/64403/HR-Recruiting-Intern",
+     "l": ""
+    },
+    {
      "t": "Consulting Intern, Italy",
      "u": "https://careers.bcg.com/global/en/job/65460/Consulting-Intern-Italy",
      "l": ""
     },
     {
-     "t": "HR Recruiting Intern",
-     "u": "https://careers.bcg.com/global/en/job/64403/HR-Recruiting-Intern",
+     "t": "Recruiting Intern Chile",
+     "u": "https://careers.bcg.com/global/en/job/68396/Recruiting-Intern-Chile",
      "l": ""
     },
     {
@@ -60,11 +65,6 @@
     {
      "t": "Intern—Employer Branding (all genders)",
      "u": "https://careers.bcg.com/global/en/job/60266/Intern—Employer-Branding-all-genders",
-     "l": ""
-    },
-    {
-     "t": "Delivery AI ​Engineer​ing Intern",
-     "u": "https://careers.bcg.com/global/en/job/56340/Delivery-AI-​Engineer​ing-Intern",
      "l": ""
     },
     {
