@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:53Z",
+ "updated": "2026-12-05T19:13Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -20,13 +20,8 @@
    "verified": false,
    "status": "ok",
    "raw": 10,
-   "matched": 1,
+   "matched": 2,
    "sample": [
-    {
-     "t": "Global Strategic Alliances Intern",
-     "u": "https://careers.bcg.com/global/en/job/64799/Global-Strategic-Alliances-Intern",
-     "l": ""
-    },
     {
      "t": "IT Service Intern",
      "u": "https://careers.bcg.com/global/en/job/60089/IT-Service-Intern",
@@ -43,18 +38,23 @@
      "l": ""
     },
     {
-     "t": "HR Recruiting Intern",
-     "u": "https://careers.bcg.com/global/en/job/64403/HR-Recruiting-Intern",
-     "l": ""
-    },
-    {
      "t": "Consulting Intern, Italy",
      "u": "https://careers.bcg.com/global/en/job/65460/Consulting-Intern-Italy",
      "l": ""
     },
     {
+     "t": "HR Recruiting Intern",
+     "u": "https://careers.bcg.com/global/en/job/64403/HR-Recruiting-Intern",
+     "l": ""
+    },
+    {
      "t": "Recruiting Intern Chile",
      "u": "https://careers.bcg.com/global/en/job/68396/Recruiting-Intern-Chile",
+     "l": ""
+    },
+    {
+     "t": "Global Strategic Alliances Intern",
+     "u": "https://careers.bcg.com/global/en/job/64799/Global-Strategic-Alliances-Intern",
      "l": ""
     },
     {
@@ -68,8 +68,8 @@
      "l": ""
     },
     {
-     "t": "Intern BCG Vantage - Energy",
-     "u": "https://careers.bcg.com/global/en/job/61229/Intern-BCG-Vantage-Energy",
+     "t": "Delivery AI ​Engineer​ing Intern",
+     "u": "https://careers.bcg.com/global/en/job/56340/Delivery-AI-​Engineer​ing-Intern",
      "l": ""
     }
    ]
@@ -149,86 +149,10 @@
    "type": "workday",
    "source": 0,
    "verified": false,
-   "status": "ok",
-   "raw": 40,
-   "matched": 7,
-   "sample": [
-    {
-     "t": "Oliver Wyman - Intern - Paris",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Paris---Euler/Oliver-Wyman---Intern---Paris_R_363855",
-     "l": "Paris - Euler"
-    },
-    {
-     "t": "Oliver Wyman - Intern - Operations – Paris (France)",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Paris---Euler/Oliver-Wyman---Intern---Operations---Paris--France-_R_295551",
-     "l": "Paris - Euler"
-    },
-    {
-     "t": "Oliver Wyman -Intern Consultant - Brussels (Belgium)",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Brussels---Herrmann-Debroux/Oliver-Wyman--Intern-Consultant---Brussels--Belgium-_R_365977-1",
-     "l": "Brussels - Herrmann Debroux"
-    },
-    {
-     "t": "OLIVER WYMAN - INTERN CONSULTANT – 2027  – NETHERLANDS",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Amsterdam---Strawinskylaan-410/OLIVER-WYMAN---INTERN-CONSULTANT---2027----NETHERLANDS_R_371974",
-     "l": "Amsterdam - Strawinskylaan 410"
-    },
-    {
-     "t": "Oliver Wyman – Actuarial Intern – Life",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Gurugram---Horizon/Oliver-Wyman---Actuarial-Intern---Life_R_303261-1",
-     "l": "Gurugram - Horizon"
-    },
-    {
-     "t": "2027 Oliver Wyman – Intern Consultant - Spanish speaker (m/f/d) – Madrid",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Madrid---Castellana/XMLNAME-2027-Oliver-Wyman---Intern-Consultant---Spanish-speaker--m-f-d----Madrid_R_363927-1",
-     "l": "Madrid - Castellana"
-    },
-    {
-     "t": "2027 Oliver Wyman – Intern Consultant - Portuguese speaker (m/f/d) – Madrid",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Madrid---Castellana/XMLNAME-2027-Oliver-Wyman---Intern-Consultant---Portuguese-speaker--m-f-d----Madrid_R_363928-1",
-     "l": "Madrid - Castellana"
-    },
-    {
-     "t": "Oliver Wyman - Summer Intern (2027) - Tokyo",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Tokyo---Akasaka/Oliver-Wyman---Summer-Intern--2027----Tokyo_R_358233",
-     "l": "Tokyo - Akasaka"
-    },
-    {
-     "t": "Oliver Wyman – Consultant Intern (M/F/D) – Italy",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Milan---Broletto/Oliver-Wyman---Consultant-Intern--M-F-D----Italy_R_358729",
-     "l": "Milan - Broletto"
-    },
-    {
-     "t": "Oliver Wyman – Consultant Intern (M/F/D) – Greece",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Athens---Othonos/Oliver-Wyman---Consultant-Intern--M-F-D----Greece_R_358857-1",
-     "l": "Athens - Othonos"
-    },
-    {
-     "t": "Oliver Wyman - Consulting Intern (m/f/d) - Austria",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Vienna---Millennium/Oliver-Wyman---Intern-Consultant--m-f-d----Austria_R_366245-1",
-     "l": "Vienna - Millennium"
-    },
-    {
-     "t": "Oliver Wyman - Consulting Intern (m/f/d) - Germany",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Munich---Mllerstrasse/Oliver-Wyman---Consulting-Intern--m-f-d----Germany_R_366265-1",
-     "l": "5 Locations"
-    },
-    {
-     "t": "Oliver Wyman - Summer Internship 2027 - London",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/London---Baker/Oliver-Wyman---Summer-Internship-2027---London_R_363389-1",
-     "l": "London - Baker"
-    },
-    {
-     "t": "Oliver Wyman - IMEA Events Intern - Dubai",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Dubai---Media/Oliver-Wyman---IMEA-Events-Intern---Dubai_R_372584-1",
-     "l": "Dubai - Media"
-    },
-    {
-     "t": "Oliver Wyman - Data & Analytics Intern Analyst -  Amsterdam",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Amsterdam---Strawinskylaan-381/Oliver-Wyman---Data---Analytics-Intern-Analyst----Amsterdam_R_364450-2",
-     "l": "Amsterdam - Strawinskylaan 381"
-    }
-   ]
+   "status": "error",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/wday/cxs/mmc/MMC/jobs",
+   "raw": 0,
+   "matched": 0
   },
   {
    "firm": "Roland Berger",
