@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:05Z",
+ "updated": "2026-12-08T22:21Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -161,9 +161,54 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 206,
+   "raw": 214,
    "matched": 6,
    "sample": [
+    {
+     "t": "AI Campus Network: Goethe-Universität x Roland Berger",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165971749",
+     "l": "Frankfurt am Main, de"
+    },
+    {
+     "t": "FS Consulting Days x Roland Berger 2027",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165955909",
+     "l": "Frankfurt am Main, de"
+    },
+    {
+     "t": "Praktikant Recruiting und Personalbetreuung (all genders)",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165951490",
+     "l": "Munich, de"
+    },
+    {
+     "t": "Office Visit: Católica SBE x Roland Berger",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165931609",
+     "l": "Munich, de"
+    },
+    {
+     "t": "【London Career Forum 2027 】カジュアルチャット（海外大学新卒の方）",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165919940",
+     "l": "Tokyo, jp"
+    },
+    {
+     "t": "【London Career Forum 2027 】Japan office MBA Summer Associate 2027 - Class of 2028",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165920299",
+     "l": "Tokyo, jp"
+    },
+    {
+     "t": "【London Career Forum 2027】キャリア採用 MBA-Fulltime",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165920099",
+     "l": "Tokyo, jp"
+    },
+    {
+     "t": "【London Career Forum 2027】海外大新卒採用　Junior Consultant",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165919999",
+     "l": "Tokyo, jp"
+    },
+    {
+     "t": "【London Career Forum 2027】カジュアルチャット（社会人経験をお持ちの方）",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165919549",
+     "l": "Tokyo, jp"
+    },
     {
      "t": "Case Workshop: HBK x Roland Berger",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000165786935",
@@ -193,51 +238,6 @@
      "t": "Business Course The Transition 2027",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000165038009",
      "l": "Amsterdam, nl"
-    },
-    {
-     "t": "Transactions and Investor Services practice (m/f/d)",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165032495",
-     "l": "Stockholm, se"
-    },
-    {
-     "t": "Expert Global Marketing & Communications - Sales Support (all genders)",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165014020",
-     "l": "Munich, de"
-    },
-    {
-     "t": "Bite of Berger 2027",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000164975486",
-     "l": "Amsterdam, nl"
-    },
-    {
-     "t": "Paid Media Expert (all genders)",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000164809320",
-     "l": "Berlin, de"
-    },
-    {
-     "t": "PhD Event 2027",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000164801419",
-     "l": "Amsterdam, nl"
-    },
-    {
-     "t": "Experienced Management Consultant (C/SC/PM) (m/f/d)",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000164755389",
-     "l": "Stockholm, se"
-    },
-    {
-     "t": "Junior Consultant (m/f/d)",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000164753380",
-     "l": "Stockholm, se"
-    },
-    {
-     "t": "Senior Expert Digital Workplace Asset & License Management",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000164515073",
-     "l": "Munich, de"
-    },
-    {
-     "t": "Consultant - Water",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000163724449",
-     "l": "Philadelphia, us"
     }
    ]
   },
@@ -404,6 +404,11 @@
    "matched": 0,
    "sample": [
     {
+     "t": "Consultant Healthcare & Life Sciences (m/w/d)",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4551?c=simon-kucher",
+     "l": ""
+    },
+    {
      "t": "Global Campaign Manager",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4550?c=simon-kucher",
      "l": ""
@@ -471,11 +476,6 @@
     {
      "t": "Associate Consultant Barcelona (January 2027)",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4536?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Summer 2027 Intern - Healthcare & Life Sciences Division [UG/Masters]",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4231?c=simon-kucher",
      "l": ""
     }
    ]
