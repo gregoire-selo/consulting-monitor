@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:29Z",
+ "updated": "2026-12-08T07:05Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -486,10 +486,10 @@
    "type": "page",
    "source": 0,
    "verified": true,
-   "status": "error",
-   "error": "Error: Page.content: Unable to retrieve content because the page is navigating and changing the content.",
+   "status": "empty",
    "raw": 0,
-   "matched": 0
+   "matched": 0,
+   "sample": []
   },
   {
    "firm": "Arthur D. Little",
