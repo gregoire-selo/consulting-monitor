@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:27Z",
+ "updated": "2026-12-10T09:29Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -161,9 +161,34 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 214,
+   "raw": 213,
    "matched": 6,
    "sample": [
+    {
+     "t": "(Junior) Consultant (all genders) - bewirb dich bis zum 15. Januar 2027",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166403199",
+     "l": "Munich, de"
+    },
+    {
+     "t": "【London Career Forum 2027】カジュアルチャット（社会人経験をお持ちの方）",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166398250",
+     "l": "Tokyo, jp"
+    },
+    {
+     "t": "【London Career Forum 2027】キャリア採用 MBA-Fulltime",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166398059",
+     "l": "Tokyo, jp"
+    },
+    {
+     "t": "【London Career Forum 2027 】カジュアルチャット（海外大学新卒の方）",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166397989",
+     "l": "Tokyo, jp"
+    },
+    {
+     "t": "【London Career Forum 2027】海外大新卒採用　Junior Consultant",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166397692",
+     "l": "Tokyo, jp"
+    },
     {
      "t": "AI Campus Network: Goethe-Universität x Roland Berger",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000165971749",
@@ -185,39 +210,14 @@
      "l": "Munich, de"
     },
     {
-     "t": "【London Career Forum 2027 】カジュアルチャット（海外大学新卒の方）",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165919940",
-     "l": "Tokyo, jp"
-    },
-    {
      "t": "【London Career Forum 2027 】Japan office MBA Summer Associate 2027 - Class of 2028",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000165920299",
-     "l": "Tokyo, jp"
-    },
-    {
-     "t": "【London Career Forum 2027】キャリア採用 MBA-Fulltime",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165920099",
-     "l": "Tokyo, jp"
-    },
-    {
-     "t": "【London Career Forum 2027】海外大新卒採用　Junior Consultant",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165919999",
-     "l": "Tokyo, jp"
-    },
-    {
-     "t": "【London Career Forum 2027】カジュアルチャット（社会人経験をお持ちの方）",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165919549",
      "l": "Tokyo, jp"
     },
     {
      "t": "Case Workshop: HBK x Roland Berger",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000165786935",
      "l": "Hamburg, de"
-    },
-    {
-     "t": "(Junior) Consultant (all genders) - bewirb dich bis zum 15. Januar 2027",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165743579",
-     "l": "Munich, de"
     },
     {
      "t": "2027 H1 Junior Consultant",
@@ -459,7 +459,7 @@
      "l": ""
     },
     {
-     "t": "Full-Stack Engineer (m/w/d)",
+     "t": "Full-Stack AI Engineer (m/w/d)",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4504?c=simon-kucher",
      "l": ""
     },
