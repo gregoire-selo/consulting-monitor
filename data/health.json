@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:21Z",
+ "updated": "2026-12-11T10:52Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -23,6 +23,16 @@
    "matched": 1,
    "sample": [
     {
+     "t": "Global Strategic Alliances Intern",
+     "u": "https://careers.bcg.com/global/en/job/64799/Global-Strategic-Alliances-Intern",
+     "l": ""
+    },
+    {
+     "t": "People & Organization Intern",
+     "u": "https://careers.bcg.com/global/en/job/70574/People-Organization-Intern",
+     "l": ""
+    },
+    {
      "t": "IT Service Intern",
      "u": "https://careers.bcg.com/global/en/job/60089/IT-Service-Intern",
      "l": ""
@@ -38,13 +48,13 @@
      "l": ""
     },
     {
-     "t": "HR Recruiting Intern",
-     "u": "https://careers.bcg.com/global/en/job/64403/HR-Recruiting-Intern",
+     "t": "Consulting Intern, Italy",
+     "u": "https://careers.bcg.com/global/en/job/65460/Consulting-Intern-Italy",
      "l": ""
     },
     {
-     "t": "Consulting Intern, Italy",
-     "u": "https://careers.bcg.com/global/en/job/65460/Consulting-Intern-Italy",
+     "t": "HR Recruiting Intern",
+     "u": "https://careers.bcg.com/global/en/job/64403/HR-Recruiting-Intern",
      "l": ""
     },
     {
@@ -53,18 +63,8 @@
      "l": ""
     },
     {
-     "t": "Global Strategic Alliances Intern",
-     "u": "https://careers.bcg.com/global/en/job/64799/Global-Strategic-Alliances-Intern",
-     "l": ""
-    },
-    {
      "t": "Delivery AI Science Intern",
      "u": "https://careers.bcg.com/global/en/job/56428/Delivery-AI-Science-Intern",
-     "l": ""
-    },
-    {
-     "t": "People & Organization Intern",
-     "u": "https://careers.bcg.com/global/en/job/70574/People-Organization-Intern",
      "l": ""
     },
     {
@@ -161,9 +161,19 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 214,
+   "raw": 216,
    "matched": 6,
    "sample": [
+    {
+     "t": "Chief of Staff (all genders) – People & Organization",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166600160",
+     "l": "Munich, de"
+    },
+    {
+     "t": "WiSo Workshop Köln",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166594404",
+     "l": "Cologne, de"
+    },
     {
      "t": "【London Career Forum 2027 】Japan office MBA Summer Associate 2027 - Class of 2028",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000166559528",
@@ -228,16 +238,6 @@
      "t": "Case Workshop: HBK x Roland Berger",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000165786935",
      "l": "Hamburg, de"
-    },
-    {
-     "t": "2027 H1 Junior Consultant",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165673538",
-     "l": "Seoul, kr"
-    },
-    {
-     "t": "Senior Consultant/Project Manager (m/w/d) Investor Support/Private Equity",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165076334",
-     "l": "Berlin, Frankfurt, Düsseldorf, Hamburg, "
     }
    ]
   },
@@ -409,7 +409,7 @@
      "l": ""
     },
     {
-     "t": "Regional Project Coordinator - SAP SuccessFactors",
+     "t": "Regional Project Coordinator - SAP SuccessFactors (fixed-term contract)",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4556?c=simon-kucher",
      "l": ""
     },
@@ -439,7 +439,7 @@
      "l": ""
     },
     {
-     "t": "Life Sciences Intern (Part-time) ライフサイエンス部門インターンシップ",
+     "t": "インターンシップ（ライフサイエンス部門専任・パートタイム）",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4505?c=simon-kucher",
      "l": ""
     },
