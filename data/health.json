@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:29Z",
+ "updated": "2026-12-11T04:21Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -161,33 +161,48 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 213,
+   "raw": 214,
    "matched": 6,
    "sample": [
     {
-     "t": "(Junior) Consultant (all genders) - bewirb dich bis zum 15. Januar 2027",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166403199",
-     "l": "Munich, de"
-    },
-    {
-     "t": "【London Career Forum 2027】カジュアルチャット（社会人経験をお持ちの方）",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166398250",
+     "t": "【London Career Forum 2027 】Japan office MBA Summer Associate 2027 - Class of 2028",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166559528",
      "l": "Tokyo, jp"
     },
     {
-     "t": "【London Career Forum 2027】キャリア採用 MBA-Fulltime",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166398059",
+     "t": "【London Career Forum 2027】カジュアルチャット（社会人経験をお持ちの方）",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166558239",
      "l": "Tokyo, jp"
     },
     {
      "t": "【London Career Forum 2027 】カジュアルチャット（海外大学新卒の方）",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166397989",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166557299",
+     "l": "Tokyo, jp"
+    },
+    {
+     "t": "【London Career Forum 2027】キャリア採用 MBA-Fulltime",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166556959",
      "l": "Tokyo, jp"
     },
     {
      "t": "【London Career Forum 2027】海外大新卒採用　Junior Consultant",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166397692",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166555309",
      "l": "Tokyo, jp"
+    },
+    {
+     "t": "Forward Deployed AI Manager (all genders)",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166468153",
+     "l": "Munich, de"
+    },
+    {
+     "t": "Referrals for CNTR | Member of technical staff: Back-end (Python) · Front-End (React) · Pr",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166462106",
+     "l": "Frankfurt am Main, de"
+    },
+    {
+     "t": "(Junior) Consultant (all genders) - bewirb dich bis zum 15. Januar 2027",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166403199",
+     "l": "Munich, de"
     },
     {
      "t": "AI Campus Network: Goethe-Universität x Roland Berger",
@@ -210,11 +225,6 @@
      "l": "Munich, de"
     },
     {
-     "t": "【London Career Forum 2027 】Japan office MBA Summer Associate 2027 - Class of 2028",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165920299",
-     "l": "Tokyo, jp"
-    },
-    {
      "t": "Case Workshop: HBK x Roland Berger",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000165786935",
      "l": "Hamburg, de"
@@ -228,16 +238,6 @@
      "t": "Senior Consultant/Project Manager (m/w/d) Investor Support/Private Equity",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000165076334",
      "l": "Berlin, Frankfurt, Düsseldorf, Hamburg, "
-    },
-    {
-     "t": "HERizon Recruiting-Event",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165054178",
-     "l": "Munich, de"
-    },
-    {
-     "t": "Business Course The Transition 2027",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165038009",
-     "l": "Amsterdam, nl"
     }
    ]
   },
@@ -292,13 +292,13 @@
      "l": ""
     },
     {
-     "t": "Assistant Director - Financial Diligence - EY-Parthenon London",
-     "u": "https://careers.ey.com/ey/job/London-Assistant-Director-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1408296533/",
+     "t": "Manager - Financial Diligence - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Manager-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1460694533/",
      "l": ""
     },
     {
-     "t": "Manager - Financial Diligence - EY-Parthenon London",
-     "u": "https://careers.ey.com/ey/job/London-Manager-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1460694533/",
+     "t": "Assistant Director - Financial Diligence - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Assistant-Director-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1408296533/",
      "l": ""
     },
     {
@@ -404,6 +404,36 @@
    "matched": 0,
    "sample": [
     {
+     "t": "Market Research Coordinator | Toronto",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4557?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "Regional Project Coordinator - SAP SuccessFactors",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4556?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "UK Marketing & Communications Manager",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4555?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "Werkstudent Digital Marketing & Analytics (m/w/d)",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4554?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "Manager - Telecommunications Consulting (m/w/d)",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4488?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "Manager - Telecommunications Consulting (m/w/d)",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4485?c=simon-kucher",
+     "l": ""
+    },
+    {
      "t": "AI Product Manager - AI Lab (m/f/d)",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4512?c=simon-kucher",
      "l": ""
@@ -446,36 +476,6 @@
     {
      "t": "Consultant – Life Sciences & Healthcare",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4544?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Intern/Associate Consultant - Life Sciences & Healthcare",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4543?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Working Student – Office Support",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4542?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Full-Stack AI Engineer (m/w/d)",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4504?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "AI Engineer - AI Lab (m/w/d)",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4304?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Manager and Senior Manager",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4255?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Werkstudent HR Operations (m/w/d)",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4541?c=simon-kucher",
      "l": ""
     }
    ]
@@ -743,6 +743,16 @@
    "matched": 3,
    "sample": [
     {
+     "t": "Senior Strategy Consultant - Private Equity - L... Private Equity Advisory · Lyon",
+     "u": "https://indefi.teamtailor.com/jobs/8867642-senior-strategy-consultant-private-equity-lyon-f-h",
+     "l": ""
+    },
+    {
+     "t": "Junior Strategy Consultant - Private Equity - L... Private Equity Advisory · Lyon",
+     "u": "https://indefi.teamtailor.com/jobs/8867575-junior-strategy-consultant-private-equity-lyon-f-h",
+     "l": ""
+    },
+    {
      "t": "Senior Strategy Consultant - Private Equity (He... Private Equity Advisory · Paris",
      "u": "https://indefi.teamtailor.com/jobs/8660275-senior-strategy-consultant-private-equity-healthcare-paris-f-h",
      "l": ""
@@ -783,18 +793,8 @@
      "l": ""
     },
     {
-     "t": "Senior Strategy Consultant - Private Equity - L... Private Equity Advisory · Lyon",
-     "u": "https://indefi.teamtailor.com/jobs/8273754-senior-strategy-consultant-private-equity-lyon-f-h",
-     "l": ""
-    },
-    {
      "t": "Senior Strategy Consultant- Private Equity - Pa... Private Equity Advisory · Paris",
      "u": "https://indefi.teamtailor.com/jobs/8115589-senior-strategy-consultant-private-equity-paris-f-h",
-     "l": ""
-    },
-    {
-     "t": "Junior Strategy Consultant - Private Equity - L... Private Equity Advisory · Lyon",
-     "u": "https://indefi.teamtailor.com/jobs/8024309-junior-strategy-consultant-private-equity-lyon-f-h",
      "l": ""
     }
    ]
