@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:52Z",
+ "updated": "2026-12-12T04:08Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -23,6 +23,11 @@
    "matched": 1,
    "sample": [
     {
+     "t": "IT Service Intern",
+     "u": "https://careers.bcg.com/global/en/job/60089/IT-Service-Intern",
+     "l": ""
+    },
+    {
      "t": "Global Strategic Alliances Intern",
      "u": "https://careers.bcg.com/global/en/job/64799/Global-Strategic-Alliances-Intern",
      "l": ""
@@ -30,11 +35,6 @@
     {
      "t": "People & Organization Intern",
      "u": "https://careers.bcg.com/global/en/job/70574/People-Organization-Intern",
-     "l": ""
-    },
-    {
-     "t": "IT Service Intern",
-     "u": "https://careers.bcg.com/global/en/job/60089/IT-Service-Intern",
      "l": ""
     },
     {
@@ -165,6 +165,11 @@
    "matched": 6,
    "sample": [
     {
+     "t": "Werkstudent HR Controlling & Reporting (all genders)",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166686719",
+     "l": "Munich, de"
+    },
+    {
      "t": "Chief of Staff (all genders) – People & Organization",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000166600160",
      "l": "Munich, de"
@@ -203,11 +208,6 @@
      "t": "Forward Deployed AI Manager (all genders)",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000166468153",
      "l": "Munich, de"
-    },
-    {
-     "t": "Referrals for CNTR | Member of technical staff: Back-end (Python) · Front-End (React) · Pr",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166462106",
-     "l": "Frankfurt am Main, de"
     },
     {
      "t": "(Junior) Consultant (all genders) - bewirb dich bis zum 15. Januar 2027",
@@ -292,13 +292,13 @@
      "l": ""
     },
     {
-     "t": "Manager - Financial Diligence - EY-Parthenon London",
-     "u": "https://careers.ey.com/ey/job/London-Manager-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1460694533/",
+     "t": "Assistant Director - Financial Diligence - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Assistant-Director-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1408296533/",
      "l": ""
     },
     {
-     "t": "Assistant Director - Financial Diligence - EY-Parthenon London",
-     "u": "https://careers.ey.com/ey/job/London-Assistant-Director-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1408296533/",
+     "t": "Manager - Financial Diligence - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Manager-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1460694533/",
      "l": ""
     },
     {
@@ -404,6 +404,11 @@
    "matched": 0,
    "sample": [
     {
+     "t": "Senior HR Coordinator, Nordics",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4558?c=simon-kucher",
+     "l": ""
+    },
+    {
      "t": "Market Research Coordinator | Toronto",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4557?c=simon-kucher",
      "l": ""
@@ -471,11 +476,6 @@
     {
      "t": "Market Research Specialist - German Proficient",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4546?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Consultant – Life Sciences & Healthcare",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4544?c=simon-kucher",
      "l": ""
     }
    ]
