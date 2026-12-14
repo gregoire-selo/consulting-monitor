@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:27Z",
+ "updated": "2026-12-14T09:29Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -133,17 +133,12 @@
    "source": 0,
    "verified": false,
    "status": "ok",
-   "raw": 3,
+   "raw": 2,
    "matched": 0,
    "sample": [
     {
-     "t": "Skip to main content ic_fluent_arrow_enter_24_filled Created with Sketch.",
+     "t": "Skip to Main Content",
      "u": "https://www.kearney.com/careers/job-search#main-content",
-     "l": ""
-    },
-    {
-     "t": "Skip to footer ic_fluent_arrow_enter_24_filled Created with Sketch.",
-     "u": "https://www.kearney.com/careers/job-search#reactFooter",
      "l": ""
     },
     {
@@ -171,9 +166,19 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 216,
+   "raw": 215,
    "matched": 6,
    "sample": [
+    {
+     "t": "WiSo Workshop Köln",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166896691",
+     "l": "Cologne, de"
+    },
+    {
+     "t": "Senior Consultant AI & Data (all genders)",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166895551",
+     "l": "Munich, de"
+    },
     {
      "t": "Werkstudent HR Controlling & Reporting (all genders)",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000166686719",
@@ -183,11 +188,6 @@
      "t": "Chief of Staff (all genders) – People & Organization",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000166600160",
      "l": "Munich, de"
-    },
-    {
-     "t": "WiSo Workshop Köln",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166594404",
-     "l": "Cologne, de"
     },
     {
      "t": "【London Career Forum 2027 】Japan office MBA Summer Associate 2027 - Class of 2028",
@@ -243,11 +243,6 @@
      "t": "Office Visit: Católica SBE x Roland Berger",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000165931609",
      "l": "Munich, de"
-    },
-    {
-     "t": "Case Workshop: HBK x Roland Berger",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165786935",
-     "l": "Hamburg, de"
     }
    ]
   },
@@ -414,6 +409,11 @@
    "matched": 0,
    "sample": [
     {
+     "t": "Senior DevOps Engineer – Azure & Terraform (m/f/d)",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4480?c=simon-kucher",
+     "l": ""
+    },
+    {
      "t": "Senior HR Coordinator, Nordics",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4558?c=simon-kucher",
      "l": ""
@@ -481,11 +481,6 @@
     {
      "t": "(Senior) HR Coordinator (m/d/w)",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4547?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Market Research Specialist - German Proficient",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4546?c=simon-kucher",
      "l": ""
     }
    ]
