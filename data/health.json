@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:29Z",
+ "updated": "2026-12-15T08:34Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -38,13 +38,13 @@
      "l": ""
     },
     {
-     "t": "Consulting Intern, Italy",
-     "u": "https://careers.bcg.com/global/en/job/65460/Consulting-Intern-Italy",
+     "t": "HR Recruiting Intern",
+     "u": "https://careers.bcg.com/global/en/job/64403/HR-Recruiting-Intern",
      "l": ""
     },
     {
-     "t": "HR Recruiting Intern",
-     "u": "https://careers.bcg.com/global/en/job/64403/HR-Recruiting-Intern",
+     "t": "Consulting Intern, Italy",
+     "u": "https://careers.bcg.com/global/en/job/65460/Consulting-Intern-Italy",
      "l": ""
     },
     {
@@ -105,6 +105,11 @@
      "l": ""
     },
     {
+     "t": "(Senior) Associate, PEGAR Execution Team Management Consulting Permanent Full-Time Warsaw ",
+     "u": "https://www.bain.com/careers/find-a-role/position/?jobid=113231",
+     "l": ""
+    },
+    {
      "t": "Legal Specialist, Privacy (m/f/d) Legal/Risk Permanent Full-Time Warsaw APPLY",
      "u": "https://www.bain.com/careers/find-a-role/position/?jobid=110785",
      "l": ""
@@ -117,11 +122,6 @@
     {
      "t": "Accountant, General Accounting Finance Permanent Full-Time Kuala Lumpur APPLY",
      "u": "https://www.bain.com/careers/find-a-role/position/?jobid=107538",
-     "l": ""
-    },
-    {
-     "t": "Senior AI Engineer, DevOps Platform & Security (m/f/d) Technology & Engineering Permanent ",
-     "u": "https://www.bain.com/careers/find-a-role/position/?jobid=111278",
      "l": ""
     }
    ]
@@ -166,13 +166,18 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 215,
+   "raw": 214,
    "matched": 6,
    "sample": [
     {
-     "t": "WiSo Workshop Köln",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166896691",
+     "t": "Boost Your Consulting Skills: WiSo x Roland Berger",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166986023",
      "l": "Cologne, de"
+    },
+    {
+     "t": "AI Campus Network: Goethe-Universität x Roland Berger",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166935474",
+     "l": "Frankfurt am Main, de"
     },
     {
      "t": "Senior Consultant AI & Data (all genders)",
@@ -225,11 +230,6 @@
      "l": "Munich, de"
     },
     {
-     "t": "AI Campus Network: Goethe-Universität x Roland Berger",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000165971749",
-     "l": "Frankfurt am Main, de"
-    },
-    {
      "t": "FS Consulting Days x Roland Berger 2027",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000165955909",
      "l": "Frankfurt am Main, de"
@@ -253,14 +253,9 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 43,
+   "raw": 42,
    "matched": 0,
    "sample": [
-    {
-     "t": "EY Parthenon - Next Generation Women Program 2027",
-     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Next-Generation-Women-Program-2027-M-28003/1457595333/",
-     "l": ""
-    },
     {
      "t": "EY Parthenon: Manager Restructuring Financiero (Madrid)",
      "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Manager-Restructuring-Financiero-%28Madrid%29-M-28003/1433481933/",
@@ -297,13 +292,13 @@
      "l": ""
     },
     {
-     "t": "Manager - Financial Diligence - EY-Parthenon London",
-     "u": "https://careers.ey.com/ey/job/London-Manager-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1460694533/",
+     "t": "Assistant Director - Financial Diligence - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Assistant-Director-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1408296533/",
      "l": ""
     },
     {
-     "t": "Assistant Director - Financial Diligence - EY-Parthenon London",
-     "u": "https://careers.ey.com/ey/job/London-Assistant-Director-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1408296533/",
+     "t": "Manager - Financial Diligence - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Manager-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1460694533/",
      "l": ""
     },
     {
@@ -329,6 +324,11 @@
     {
      "t": "Assistant Director, Supply Chain, Operational Strategy, EY Parthenon",
      "u": "https://careers.ey.com/ey/job/London-Assistant-Director%2C-Supply-Chain%2C-Operational-Strategy%2C-EY-Parthenon-SE1-2AF/1366982833/",
+     "l": ""
+    },
+    {
+     "t": "Manager, M&A Deal Management, Strategy and Execution, EY Parthenon",
+     "u": "https://careers.ey.com/ey/job/London-Manager%2C-M&A-Deal-Management%2C-Strategy-and-Execution%2C-EY-Parthenon-SE1-2AF/1397435033/",
      "l": ""
     }
    ]
@@ -409,6 +409,16 @@
    "matched": 0,
    "sample": [
     {
+     "t": "Market Research Coordinator | Toronto",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4559?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "Director Platform Operations & Architecture (m/w/d)",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4548?c=simon-kucher",
+     "l": ""
+    },
+    {
      "t": "Senior DevOps Engineer – Azure & Terraform (m/f/d)",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4480?c=simon-kucher",
      "l": ""
@@ -416,11 +426,6 @@
     {
      "t": "Senior HR Coordinator, Nordics",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4558?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Market Research Coordinator | Toronto",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4557?c=simon-kucher",
      "l": ""
     },
     {
@@ -476,11 +481,6 @@
     {
      "t": "Global Campaign Manager",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4550?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "(Senior) HR Coordinator (m/d/w)",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4547?c=simon-kucher",
      "l": ""
     }
    ]
