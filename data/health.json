@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:29Z",
+ "updated": "2026-12-16T20:16Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -38,11 +38,6 @@
      "l": ""
     },
     {
-     "t": "HR Recruiting Intern",
-     "u": "https://careers.bcg.com/global/en/job/64403/HR-Recruiting-Intern",
-     "l": ""
-    },
-    {
      "t": "Consulting Intern, Italy",
      "u": "https://careers.bcg.com/global/en/job/65460/Consulting-Intern-Italy",
      "l": ""
@@ -65,6 +60,11 @@
     {
      "t": "People & Organization Intern",
      "u": "https://careers.bcg.com/global/en/job/70574/People-Organization-Intern",
+     "l": ""
+    },
+    {
+     "t": "HR & Recruiting Intern",
+     "u": "https://careers.bcg.com/global/en/job/64403/HR-Recruiting-Intern",
      "l": ""
     },
     {
@@ -100,7 +100,7 @@
      "l": ""
     },
     {
-     "t": "(Senior) Associate, PEGAR Execution Team (m/f/d) Analytics, Data, & Research Permanent Ful",
+     "t": "(Senior) Associate, Private Equity Research Execution Team (m/f/d) Analytics, Data, & Rese",
      "u": "https://www.bain.com/careers/find-a-role/position/?jobid=113231",
      "l": ""
     },
@@ -133,12 +133,82 @@
    "source": 0,
    "verified": false,
    "status": "ok",
-   "raw": 1,
+   "raw": 21,
    "matched": 0,
    "sample": [
     {
      "t": "Skip to main content",
-     "u": "https://www.kearney.com/careers/job-search#main-content",
+     "u": "https://www.kearney.com/careers/job-search",
+     "l": ""
+    },
+    {
+     "t": "Associate Consultant, Kearney Activate - Prokura",
+     "u": "https://www.kearney.com/en-US/External/job/Activate---Dallas/Associate-Consultant--Kearney-Activate---Prokura_JR100772-2",
+     "l": ""
+    },
+    {
+     "t": "Operations Manager- Source, Kearney Activate",
+     "u": "https://www.kearney.com/en-US/External/job/Mexico-City/Operations-Manager--Source--Kearney-Activate_JR100773",
+     "l": ""
+    },
+    {
+     "t": "Sr Administrative Assistant & Office Coordinator",
+     "u": "https://www.kearney.com/en-US/External/job/San-Francisco/Sr-Administrative-Assistant---Office-Coordinator_JR100770",
+     "l": ""
+    },
+    {
+     "t": "Kearney Associate, Digital Operations, Supply Chain Design & Optimization",
+     "u": "https://www.kearney.com/en-US/External/job/Chicago/Kearney-Associate--Digital-Operations--Supply-Chain-Design---Optimization_JR100767",
+     "l": ""
+    },
+    {
+     "t": "Senior Operations Analyst - Source, Kearney Activate",
+     "u": "https://www.kearney.com/en-US/External/job/Mexico-City/Senior-Operations-Analyst---Source--Kearney-Activate_JR100630",
+     "l": ""
+    },
+    {
+     "t": "Senior Operations Consultant- Source, Kearney Activate",
+     "u": "https://www.kearney.com/en-US/External/job/Mexico-City/Senior-Operations-Consultant--Source--Kearney-Activate_JR100632",
+     "l": ""
+    },
+    {
+     "t": "Sr Administrative Assistant & Office Coordinator",
+     "u": "https://www.kearney.com/en-US/External/job/Dallas/Sr-Administrative-Assistant---Office-Coordinator_JR100766",
+     "l": ""
+    },
+    {
+     "t": "Kearney Senior Business Analyst, Strategic Operations (SOP) Plan Tower",
+     "u": "https://www.kearney.com/en-US/External/job/Chicago/Kearney-Senior-Business-Analyst--Strategic-Operations--SOP--Plan-Tower_JR100698",
+     "l": ""
+    },
+    {
+     "t": "Operations Consultant- Source, Kearney Activate",
+     "u": "https://www.kearney.com/en-US/External/job/Mexico-City/Operations-Consultant--Source--Kearney-Activate_JR100631",
+     "l": ""
+    },
+    {
+     "t": "Beca en el departamento de Finanzas y Contabilidad",
+     "u": "https://www.kearney.com/en-US/External/job/Madrid/Beca-en-el-departamento-de-Finanzas-y-Contabilidad_JR100765",
+     "l": ""
+    },
+    {
+     "t": "Kearney Activate Value Realization Digital (Senior) Expert",
+     "u": "https://www.kearney.com/en-US/External/job/Dusseldorf/Kearney-Activate-Value-Realization-Digital--Senior--Expert_JR100598",
+     "l": ""
+    },
+    {
+     "t": "Kearney Associate Automotive",
+     "u": "https://www.kearney.com/en-US/External/job/Dusseldorf/Kearney-Associate-Automotive-2026-2027_JR100581",
+     "l": ""
+    },
+    {
+     "t": "Kearney Associate / Manager Telecommunication, Technology and Media Companies",
+     "u": "https://www.kearney.com/en-US/External/job/Dusseldorf/Kearney-Associate---Manager-Telecommunication--Technology-and-Media-Companies-2026-2027_JR100577",
+     "l": ""
+    },
+    {
+     "t": "Kearney Associate / Manager Supply Chain",
+     "u": "https://www.kearney.com/en-US/External/job/Dusseldorf/Kearney-Associate---Manager-Supply-Chain-2026-2027_JR100575",
      "l": ""
     }
    ]
@@ -161,9 +231,19 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 211,
+   "raw": 212,
    "matched": 6,
    "sample": [
+    {
+     "t": "Senior AI/ML Engineer (all genders)",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167493988",
+     "l": "Frankfurt am Main, de"
+    },
+    {
+     "t": "(Senior) Personal Assistant",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167390815",
+     "l": "Kuala Lumpur, my"
+    },
     {
      "t": "(Senior) Consultant/Project Manager Insurance (all genders)",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000167223461",
@@ -228,16 +308,6 @@
      "t": "【London Career Forum 2027】海外大新卒採用　Junior Consultant",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000166555309",
      "l": "Tokyo, jp"
-    },
-    {
-     "t": "Forward Deployed AI Manager (all genders)",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166468153",
-     "l": "Munich, de"
-    },
-    {
-     "t": "(Junior) Consultant (all genders) - bewirb dich bis zum 15. Januar 2027",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166403199",
-     "l": "Munich, de"
     }
    ]
   },
@@ -262,13 +332,13 @@
      "l": ""
     },
     {
-     "t": "EY Parthenon: Manager M&A sector Financiero",
-     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Manager-M&A-sector-Financiero-M-28020/1437136233/",
+     "t": "EY Parthenon: Consultor/a Senior Valoraciones RICS (Transaction Real Estate)",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Consultora-Senior-Valoraciones-RICS-%28Transaction-Real-Estate%29-M-28003/1449981533/",
      "l": ""
     },
     {
-     "t": "EY Parthenon: Consultor/a Senior Valoraciones RICS (Transaction Real Estate)",
-     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Consultora-Senior-Valoraciones-RICS-%28Transaction-Real-Estate%29-M-28003/1449981533/",
+     "t": "EY Parthenon: Manager M&A sector Financiero",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Manager-M&A-sector-Financiero-M-28020/1437136233/",
      "l": ""
     },
     {
@@ -401,8 +471,53 @@
    "verified": true,
    "status": "ok",
    "raw": 25,
-   "matched": 0,
+   "matched": 2,
    "sample": [
+    {
+     "t": "Campus Recruiter (Contract)",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4568?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "Associate Consultant 2027",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4530?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "Praktikant Office Management - Empfang (m/w/d)",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4565?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "Senior Manager",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4564?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "Senior Manager Digital Strategy & Transformation (m/w/d)",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4562?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "Global Head IT Security",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4561?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "Intern/Associate Consultant – Healthcare & Life Sciences (m/w/d)",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4517?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "Associate Consultant (m/f/d) - Stage de césure",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4567?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "Associate Consultant (m/f/d) - Stage de fin d'études",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4566?c=simon-kucher",
+     "l": ""
+    },
     {
      "t": "Assistant/Senior Assistant (Italian-speaking)",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4560?c=simon-kucher",
@@ -431,51 +546,6 @@
     {
      "t": "Regional Project Coordinator - SAP SuccessFactors (fixed-term contract)",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4556?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "UK Marketing & Communications Manager",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4555?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Werkstudent Digital Marketing & Analytics (m/w/d)",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4554?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Manager - Telecommunications Consulting (m/w/d)",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4488?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Manager - Telecommunications Consulting (m/w/d)",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4485?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "AI Product Manager - AI Lab (m/f/d)",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4512?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "インターンシップ（ライフサイエンス部門専任・パートタイム）",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4505?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "AI Product Manager (m/w/d)",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4468?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Office Manager (m/w/d)",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4553?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Consultant Healthcare & Life Sciences (m/w/d)",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4551?c=simon-kucher",
      "l": ""
     }
    ]
