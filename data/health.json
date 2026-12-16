@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:23Z",
+ "updated": "2026-12-16T05:00Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -38,13 +38,13 @@
      "l": ""
     },
     {
-     "t": "Consulting Intern, Italy",
-     "u": "https://careers.bcg.com/global/en/job/65460/Consulting-Intern-Italy",
+     "t": "HR Recruiting Intern",
+     "u": "https://careers.bcg.com/global/en/job/64403/HR-Recruiting-Intern",
      "l": ""
     },
     {
-     "t": "HR Recruiting Intern",
-     "u": "https://careers.bcg.com/global/en/job/64403/HR-Recruiting-Intern",
+     "t": "Consulting Intern, Italy",
+     "u": "https://careers.bcg.com/global/en/job/65460/Consulting-Intern-Italy",
      "l": ""
     },
     {
@@ -161,7 +161,7 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 214,
+   "raw": 211,
    "matched": 6,
    "sample": [
     {
@@ -287,13 +287,13 @@
      "l": ""
     },
     {
-     "t": "Assistant Director - Financial Diligence - EY-Parthenon London",
-     "u": "https://careers.ey.com/ey/job/London-Assistant-Director-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1408296533/",
+     "t": "Manager - Financial Diligence - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Manager-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1460694533/",
      "l": ""
     },
     {
-     "t": "Manager - Financial Diligence - EY-Parthenon London",
-     "u": "https://careers.ey.com/ey/job/London-Manager-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1460694533/",
+     "t": "Assistant Director - Financial Diligence - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Assistant-Director-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1408296533/",
      "l": ""
     },
     {
@@ -404,6 +404,11 @@
    "matched": 0,
    "sample": [
     {
+     "t": "Assistant/Senior Assistant (Italian-speaking)",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4560?c=simon-kucher",
+     "l": ""
+    },
+    {
      "t": "Market Research Coordinator | Toronto",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4559?c=simon-kucher",
      "l": ""
@@ -471,11 +476,6 @@
     {
      "t": "Consultant Healthcare & Life Sciences (m/w/d)",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4551?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Global Campaign Manager",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4550?c=simon-kucher",
      "l": ""
     }
    ]
