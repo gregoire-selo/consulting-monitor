@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:46Z",
+ "updated": "2026-12-17T17:12Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -20,23 +20,8 @@
    "verified": false,
    "status": "ok",
    "raw": 10,
-   "matched": 1,
+   "matched": 2,
    "sample": [
-    {
-     "t": "Global Strategic Alliances Intern",
-     "u": "https://careers.bcg.com/global/en/job/64799/Global-Strategic-Alliances-Intern",
-     "l": ""
-    },
-    {
-     "t": "People & Organization Intern",
-     "u": "https://careers.bcg.com/global/en/job/70574/People-Organization-Intern",
-     "l": ""
-    },
-    {
-     "t": "IT Service Intern",
-     "u": "https://careers.bcg.com/global/en/job/60089/IT-Service-Intern",
-     "l": ""
-    },
     {
      "t": "Intern, Türkiye",
      "u": "https://careers.bcg.com/global/en/job/59759/Intern-Türkiye",
@@ -58,8 +43,18 @@
      "l": ""
     },
     {
+     "t": "Global Strategic Alliances Intern",
+     "u": "https://careers.bcg.com/global/en/job/64799/Global-Strategic-Alliances-Intern",
+     "l": ""
+    },
+    {
      "t": "Delivery AI Science Intern",
      "u": "https://careers.bcg.com/global/en/job/56428/Delivery-AI-Science-Intern",
+     "l": ""
+    },
+    {
+     "t": "People & Organization Intern",
+     "u": "https://careers.bcg.com/global/en/job/70574/People-Organization-Intern",
      "l": ""
     },
     {
@@ -70,6 +65,11 @@
     {
      "t": "Intern—Employer Branding (all genders)",
      "u": "https://careers.bcg.com/global/en/job/60266/Intern—Employer-Branding-all-genders",
+     "l": ""
+    },
+    {
+     "t": "Delivery AI ​Engineer​ing Intern",
+     "u": "https://careers.bcg.com/global/en/job/56340/Delivery-AI-​Engineer​ing-Intern",
      "l": ""
     }
    ]
@@ -142,6 +142,51 @@
      "l": ""
     },
     {
+     "t": "Prokura Senior Consultant 2026",
+     "u": "https://www.kearney.com/en-US/External/job/Prokura-Germany/Prokura-Senior-Consultant-2026_JR100733",
+     "l": ""
+    },
+    {
+     "t": "Senior Consultant, Kearney Activate - Prokura",
+     "u": "https://www.kearney.com/en-US/External/job/Dallas/Senior-Consultant--Kearney-Activate---Prokura_JR100787",
+     "l": ""
+    },
+    {
+     "t": "Kearney Business Analyst Intern Winter 2027",
+     "u": "https://www.kearney.com/en-US/External/job/Johannesburg/Kearney-Business-Analyst-Intern-Winter-2027_JR100668",
+     "l": ""
+    },
+    {
+     "t": "Prokura Spain - Project Manager/Senior Project Manager",
+     "u": "https://www.kearney.com/en-US/External/job/Madrid/Prokura-Spain---Project-Manager-Senior-Project-Manager_JR100721",
+     "l": ""
+    },
+    {
+     "t": "Prokura France 2027 - Senior Consultant",
+     "u": "https://www.kearney.com/en-US/External/job/Paris-France/Prokura-France-2027---Senior-Consultant_JR100625",
+     "l": ""
+    },
+    {
+     "t": "Prokura Senior Director",
+     "u": "https://www.kearney.com/en-US/External/job/Paris-France/Prokura-Associate-Partner_JR100722",
+     "l": ""
+    },
+    {
+     "t": "2026 Kearney Consultant (Analyst - Manager) - MNL",
+     "u": "https://www.kearney.com/en-US/External/job/Manila/XMLNAME-2026-Kearney-Consultant--Analyst---Manager----MNL_JR100784",
+     "l": ""
+    },
+    {
+     "t": "Kearney Junior Analyst 2027 (MNL)",
+     "u": "https://www.kearney.com/en-US/External/job/Manila/Kearney-Junior-Analyst-2027--MNL-_JR100783",
+     "l": ""
+    },
+    {
+     "t": "2027 Kearney Senior Business Analyst",
+     "u": "https://www.kearney.com/en-US/External/job/Manila/XMLNAME-2027-Kearney-Senior-Business-Analyst_JR100782",
+     "l": ""
+    },
+    {
      "t": "Associate Consultant, Kearney Activate - Prokura",
      "u": "https://www.kearney.com/en-US/External/job/Activate---Dallas/Associate-Consultant--Kearney-Activate---Prokura_JR100772-2",
      "l": ""
@@ -165,51 +210,6 @@
      "t": "Senior Operations Analyst - Source, Kearney Activate",
      "u": "https://www.kearney.com/en-US/External/job/Mexico-City/Senior-Operations-Analyst---Source--Kearney-Activate_JR100630",
      "l": ""
-    },
-    {
-     "t": "Senior Operations Consultant- Source, Kearney Activate",
-     "u": "https://www.kearney.com/en-US/External/job/Mexico-City/Senior-Operations-Consultant--Source--Kearney-Activate_JR100632",
-     "l": ""
-    },
-    {
-     "t": "Sr Administrative Assistant & Office Coordinator",
-     "u": "https://www.kearney.com/en-US/External/job/Dallas/Sr-Administrative-Assistant---Office-Coordinator_JR100766",
-     "l": ""
-    },
-    {
-     "t": "Kearney Senior Business Analyst, Strategic Operations (SOP) Plan Tower",
-     "u": "https://www.kearney.com/en-US/External/job/Chicago/Kearney-Senior-Business-Analyst--Strategic-Operations--SOP--Plan-Tower_JR100698",
-     "l": ""
-    },
-    {
-     "t": "Operations Consultant- Source, Kearney Activate",
-     "u": "https://www.kearney.com/en-US/External/job/Mexico-City/Operations-Consultant--Source--Kearney-Activate_JR100631",
-     "l": ""
-    },
-    {
-     "t": "Beca en el departamento de Finanzas y Contabilidad",
-     "u": "https://www.kearney.com/en-US/External/job/Madrid/Beca-en-el-departamento-de-Finanzas-y-Contabilidad_JR100765",
-     "l": ""
-    },
-    {
-     "t": "Kearney Activate Value Realization Digital (Senior) Expert",
-     "u": "https://www.kearney.com/en-US/External/job/Dusseldorf/Kearney-Activate-Value-Realization-Digital--Senior--Expert_JR100598",
-     "l": ""
-    },
-    {
-     "t": "Kearney Associate Automotive",
-     "u": "https://www.kearney.com/en-US/External/job/Dusseldorf/Kearney-Associate-Automotive-2026-2027_JR100581",
-     "l": ""
-    },
-    {
-     "t": "Kearney Associate / Manager Telecommunication, Technology and Media Companies",
-     "u": "https://www.kearney.com/en-US/External/job/Dusseldorf/Kearney-Associate---Manager-Telecommunication--Technology-and-Media-Companies-2026-2027_JR100577",
-     "l": ""
-    },
-    {
-     "t": "Kearney Associate / Manager Supply Chain",
-     "u": "https://www.kearney.com/en-US/External/job/Dusseldorf/Kearney-Associate---Manager-Supply-Chain-2026-2027_JR100575",
-     "l": ""
     }
    ]
   },
@@ -231,12 +231,52 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 212,
-   "matched": 6,
+   "raw": 218,
+   "matched": 5,
    "sample": [
     {
-     "t": "Senior AI/ML Engineer (all genders)",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167493988",
+     "t": "CNTR | AI Product Marketing Lead (all genders)",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167713533",
+     "l": "Frankfurt am Main, de"
+    },
+    {
+     "t": "Werkstudent (all genders) Marketing & Operations",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167701781",
+     "l": "Munich, de"
+    },
+    {
+     "t": "CNTR | Senior AI/ML Engineer (all genders)",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167702609",
+     "l": "Frankfurt am Main, de"
+    },
+    {
+     "t": "CNTR | Member of Technical Staff (all genders)",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167700029",
+     "l": "Frankfurt am Main, de"
+    },
+    {
+     "t": "CNTR | Senior Backend Engineer - Python (all genders)",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167699878",
+     "l": "Frankfurt am Main, de"
+    },
+    {
+     "t": "CNTR | Senior Infrastructure & Security Engineer (all genders)",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167699368",
+     "l": "Frankfurt am Main, de"
+    },
+    {
+     "t": "CNTR | Technical Project Manager (all genders)",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167697949",
+     "l": "Frankfurt am Main, de"
+    },
+    {
+     "t": "CNTR | Product Designer (all genders)",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167690878",
+     "l": "Frankfurt am Main, de"
+    },
+    {
+     "t": "CNTR | Product Owner (all genders)",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167690458",
      "l": "Frankfurt am Main, de"
     },
     {
@@ -268,46 +308,6 @@
      "t": "AI Campus Network: Goethe-Universität x Roland Berger",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000166935474",
      "l": "Frankfurt am Main, de"
-    },
-    {
-     "t": "Senior Consultant AI & Data (all genders)",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166895551",
-     "l": "Munich, de"
-    },
-    {
-     "t": "Werkstudent HR Controlling & Reporting (all genders)",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166686719",
-     "l": "Munich, de"
-    },
-    {
-     "t": "Chief of Staff (all genders) – People & Organization",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166600160",
-     "l": "Munich, de"
-    },
-    {
-     "t": "【London Career Forum 2027 】Japan office MBA Summer Associate 2027 - Class of 2028",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166559528",
-     "l": "Tokyo, jp"
-    },
-    {
-     "t": "【London Career Forum 2027】カジュアルチャット（社会人経験をお持ちの方）",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166558239",
-     "l": "Tokyo, jp"
-    },
-    {
-     "t": "【London Career Forum 2027 】カジュアルチャット（海外大学新卒の方）",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166557299",
-     "l": "Tokyo, jp"
-    },
-    {
-     "t": "【London Career Forum 2027】キャリア採用 MBA-Fulltime",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166556959",
-     "l": "Tokyo, jp"
-    },
-    {
-     "t": "【London Career Forum 2027】海外大新卒採用　Junior Consultant",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166555309",
-     "l": "Tokyo, jp"
     }
    ]
   },
@@ -318,7 +318,7 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 42,
+   "raw": 43,
    "matched": 0,
    "sample": [
     {
@@ -329,6 +329,11 @@
     {
      "t": "EY Parthenon: Manager Financial Due Diligence - Servicios Financieros (Madrid)",
      "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Manager-Financial-Due-Diligence-Servicios-Financieros-%28Madrid%29-M-28003/1455194433/",
+     "l": ""
+    },
+    {
+     "t": "EY Parthenon: Consultor/a Valoraciones Sector Financiero",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Consultora-Valoraciones-Sector-Financiero-M-28003/1467391733/",
      "l": ""
     },
     {
@@ -389,11 +394,6 @@
     {
      "t": "Assistant Director, Supply Chain, Operational Strategy, EY Parthenon",
      "u": "https://careers.ey.com/ey/job/London-Assistant-Director%2C-Supply-Chain%2C-Operational-Strategy%2C-EY-Parthenon-SE1-2AF/1366982833/",
-     "l": ""
-    },
-    {
-     "t": "Manager, M&A Deal Management, Strategy and Execution, EY Parthenon",
-     "u": "https://careers.ey.com/ey/job/London-Manager%2C-M&A-Deal-Management%2C-Strategy-and-Execution%2C-EY-Parthenon-SE1-2AF/1397435033/",
      "l": ""
     }
    ]
@@ -474,6 +474,31 @@
    "matched": 2,
    "sample": [
     {
+     "t": "Group People Analytics Manager",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4573?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "AI Full-Stack Engineer (m/f/d)",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4569?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "AI Engineer (m/f/d)",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4572?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "Manager Healthcare & Medical Technology (m/f/d)",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4571?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "AI Product Manager (m/f/d)",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4570?c=simon-kucher",
+     "l": ""
+    },
+    {
      "t": "Campus Recruiter (Contract)",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4568?c=simon-kucher",
      "l": ""
@@ -491,6 +516,11 @@
     {
      "t": "Senior Manager",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4564?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "Global Head IT Security (m/w/d)",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4563?c=simon-kucher",
      "l": ""
     },
     {
@@ -516,36 +546,6 @@
     {
      "t": "Associate Consultant (m/f/d) - Stage de fin d'études",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4566?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Assistant/Senior Assistant (Italian-speaking)",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4560?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Market Research Coordinator | Toronto",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4559?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Director Platform Operations & Architecture (m/w/d)",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4548?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Senior DevOps Engineer – Azure & Terraform (m/f/d)",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4480?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Senior HR Coordinator, Nordics",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4558?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Regional Project Coordinator - SAP SuccessFactors (fixed-term contract)",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4556?c=simon-kucher",
      "l": ""
     }
    ]
