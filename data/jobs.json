@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:12Z",
+ "updated": "2026-12-18T00:27Z",
  "jobs": {
   "81dc7b1f5607": {
    "id": "81dc7b1f5607",
@@ -15,7 +15,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-07T02:28Z",
+   "last_seen": "2026-12-18T00:27Z",
    "active": true
   },
   "8576edf0b9a6": {
@@ -32,7 +32,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-07T02:28Z",
+   "last_seen": "2026-12-18T00:27Z",
    "active": true
   },
   "f920c61087a7": {
@@ -49,7 +49,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-07T02:28Z",
+   "last_seen": "2026-12-18T00:27Z",
    "active": true
   },
   "7ce12a49946b": {
@@ -66,7 +66,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-07T02:28Z",
+   "last_seen": "2026-12-18T00:27Z",
    "active": true
   },
   "49e035f5b5f8": {
@@ -83,7 +83,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-07T02:28Z",
+   "last_seen": "2026-12-18T00:27Z",
    "active": true
   },
   "cdbcd4b1a6e8": {
@@ -100,7 +100,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-07T02:28Z",
+   "last_seen": "2026-12-18T00:27Z",
    "active": true
   },
   "62a498bbd74b": {
@@ -117,7 +117,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-07T02:28Z",
+   "last_seen": "2026-12-18T00:27Z",
    "active": true
   },
   "52587193b998": {
@@ -134,7 +134,7 @@
    "deadline": "2026-12-31",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-17T17:12Z",
+   "last_seen": "2026-12-18T00:27Z",
    "active": true
   },
   "76e5e51c1587": {
@@ -151,7 +151,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-17T17:12Z",
+   "last_seen": "2026-12-18T00:27Z",
    "active": true
   },
   "5f9264477e32": {
@@ -220,7 +220,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-17T17:12Z",
+   "last_seen": "2026-12-18T00:27Z",
    "active": true
   },
   "745965efef82": {
@@ -237,7 +237,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-17T17:12Z",
+   "last_seen": "2026-12-18T00:27Z",
    "active": true
   },
   "abca647e2b6e": {
@@ -270,7 +270,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-17T17:12Z",
+   "last_seen": "2026-12-18T00:27Z",
    "active": true
   },
   "3ad21159cd96": {
@@ -287,7 +287,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-17T17:12Z",
+   "last_seen": "2026-12-18T00:27Z",
    "active": true
   },
   "7fc10e8d1bd7": {
@@ -304,7 +304,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-17T17:12Z",
+   "last_seen": "2026-12-18T00:27Z",
    "active": true
   },
   "cbe32eaf5e80": {
@@ -321,7 +321,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-17T17:12Z",
+   "last_seen": "2026-12-18T00:27Z",
    "active": true
   },
   "ee85a8c5c03b": {
@@ -410,7 +410,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-04T19:43Z",
-   "last_seen": "2026-12-17T17:12Z",
+   "last_seen": "2026-12-18T00:27Z",
    "active": true
   },
   "58d4ee5e3911": {
@@ -427,7 +427,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-04T19:43Z",
-   "last_seen": "2026-12-17T17:12Z",
+   "last_seen": "2026-12-18T00:27Z",
    "active": true
   },
   "c4620be4b745": {
@@ -552,7 +552,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-24T05:18Z",
-   "last_seen": "2026-12-17T17:12Z",
+   "last_seen": "2026-12-18T00:27Z",
    "active": true
   },
   "223d6455632d": {
@@ -569,7 +569,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-24T21:07Z",
-   "last_seen": "2026-12-17T17:12Z",
+   "last_seen": "2026-12-18T00:27Z",
    "active": true
   },
   "ebae564ebbef": {
@@ -604,7 +604,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-12-02T08:54Z",
-   "last_seen": "2026-12-17T17:12Z",
+   "last_seen": "2026-12-18T00:27Z",
    "active": true
   },
   "805aea6b1253": {
@@ -621,7 +621,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-12-16T20:16Z",
-   "last_seen": "2026-12-17T17:12Z",
+   "last_seen": "2026-12-18T00:27Z",
    "active": true
   },
   "e46d176b7402": {
@@ -638,7 +638,41 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-12-16T20:16Z",
-   "last_seen": "2026-12-17T17:12Z",
+   "last_seen": "2026-12-18T00:27Z",
+   "active": true
+  },
+  "cd5c0aecd647": {
+   "id": "cd5c0aecd647",
+   "firm": "Oliver Wyman",
+   "tier": 2,
+   "title": "Oliver Wyman - Consulting Internship - Analytics -  Spain",
+   "url": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Madrid---Castellana/Oliver-Wyman---Internship---Data---Analytics----Spain_R_323473-1",
+   "location": "Madrid - Castellana",
+   "cities": [
+    "Madrid"
+   ],
+   "posted": "2026-12-17",
+   "deadline": "",
+   "details_checked": true,
+   "first_seen": "2026-12-18T00:27Z",
+   "last_seen": "2026-12-18T00:27Z",
+   "active": true
+  },
+  "9d75c084a733": {
+   "id": "9d75c084a733",
+   "firm": "Oliver Wyman",
+   "tier": 2,
+   "title": "Oliver Wyman - Stage 2A Polytechnique - Paris (France)",
+   "url": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Paris---Euler/Oliver-Wyman---Stage-2A-Polytechnique---Paris--France-_R_375352",
+   "location": "Paris - Euler",
+   "cities": [
+    "Paris"
+   ],
+   "posted": "2026-12-09",
+   "deadline": "",
+   "details_checked": true,
+   "first_seen": "2026-12-18T00:27Z",
+   "last_seen": "2026-12-18T00:27Z",
    "active": true
   }
  }

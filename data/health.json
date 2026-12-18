@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:12Z",
+ "updated": "2026-12-18T00:27Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -142,6 +142,16 @@
      "l": ""
     },
     {
+     "t": "Benefits manager",
+     "u": "https://www.kearney.com/en-US/External/job/Chicago/Benefits-manager_JR100789",
+     "l": ""
+    },
+    {
+     "t": "2027 - Business Analyst - Copenhagen",
+     "u": "https://www.kearney.com/en-US/External/job/Copenhagen/XMLNAME-2027---Business-Analyst---Copehagen_JR100786",
+     "l": ""
+    },
+    {
      "t": "Prokura Senior Consultant 2026",
      "u": "https://www.kearney.com/en-US/External/job/Prokura-Germany/Prokura-Senior-Consultant-2026_JR100733",
      "l": ""
@@ -187,6 +197,11 @@
      "l": ""
     },
     {
+     "t": "2027 - Student Analyst - Copenhagen",
+     "u": "https://www.kearney.com/en-US/External/job/Copenhagen/XMLNAME-2027---Student-Analyst---Copenhagen_JR100788",
+     "l": ""
+    },
+    {
      "t": "Associate Consultant, Kearney Activate - Prokura",
      "u": "https://www.kearney.com/en-US/External/job/Activate---Dallas/Associate-Consultant--Kearney-Activate---Prokura_JR100772-2",
      "l": ""
@@ -194,21 +209,6 @@
     {
      "t": "Operations Manager- Source, Kearney Activate",
      "u": "https://www.kearney.com/en-US/External/job/Mexico-City/Operations-Manager--Source--Kearney-Activate_JR100773",
-     "l": ""
-    },
-    {
-     "t": "Sr Administrative Assistant & Office Coordinator",
-     "u": "https://www.kearney.com/en-US/External/job/San-Francisco/Sr-Administrative-Assistant---Office-Coordinator_JR100770",
-     "l": ""
-    },
-    {
-     "t": "Kearney Associate, Digital Operations, Supply Chain Design & Optimization",
-     "u": "https://www.kearney.com/en-US/External/job/Chicago/Kearney-Associate--Digital-Operations--Supply-Chain-Design---Optimization_JR100767",
-     "l": ""
-    },
-    {
-     "t": "Senior Operations Analyst - Source, Kearney Activate",
-     "u": "https://www.kearney.com/en-US/External/job/Mexico-City/Senior-Operations-Analyst---Source--Kearney-Activate_JR100630",
      "l": ""
     }
    ]
@@ -219,10 +219,86 @@
    "type": "workday",
    "source": 0,
    "verified": false,
-   "status": "error",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/wday/cxs/mmc/MMC/jobs",
-   "raw": 0,
-   "matched": 0
+   "status": "ok",
+   "raw": 40,
+   "matched": 9,
+   "sample": [
+    {
+     "t": "Oliver Wyman - Intern - Paris",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Paris---Euler/Oliver-Wyman---Intern---Paris_R_363855",
+     "l": "Paris - Euler"
+    },
+    {
+     "t": "Oliver Wyman - Intern - Operations – Paris (France)",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Paris---Euler/Oliver-Wyman---Intern---Operations---Paris--France-_R_295551",
+     "l": "Paris - Euler"
+    },
+    {
+     "t": "Oliver Wyman -Intern Consultant - Brussels (Belgium)",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Brussels---Herrmann-Debroux/Oliver-Wyman--Intern-Consultant---Brussels--Belgium-_R_365977-1",
+     "l": "Brussels - Herrmann Debroux"
+    },
+    {
+     "t": "OLIVER WYMAN - INTERN CONSULTANT – 2027  – NETHERLANDS",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Amsterdam---Strawinskylaan-410/OLIVER-WYMAN---INTERN-CONSULTANT---2027----NETHERLANDS_R_371974",
+     "l": "Amsterdam - Strawinskylaan 410"
+    },
+    {
+     "t": "Oliver Wyman – Actuarial Intern – Life",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Gurugram---Horizon/Oliver-Wyman---Actuarial-Intern---Life_R_303261-1",
+     "l": "Gurugram - Horizon"
+    },
+    {
+     "t": "2027 Oliver Wyman – Intern Consultant - Spanish speaker (m/f/d) – Madrid",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Madrid---Castellana/XMLNAME-2027-Oliver-Wyman---Intern-Consultant---Spanish-speaker--m-f-d----Madrid_R_363927-1",
+     "l": "Madrid - Castellana"
+    },
+    {
+     "t": "2027 Oliver Wyman – Intern Consultant - Portuguese speaker (m/f/d) – Madrid",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Madrid---Castellana/XMLNAME-2027-Oliver-Wyman---Intern-Consultant---Portuguese-speaker--m-f-d----Madrid_R_363928-1",
+     "l": "Madrid - Castellana"
+    },
+    {
+     "t": "Oliver Wyman – Consultant Intern (M/F/D) – Italy",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Milan---Broletto/Oliver-Wyman---Consultant-Intern--M-F-D----Italy_R_358729",
+     "l": "Milan - Broletto"
+    },
+    {
+     "t": "Oliver Wyman – Consultant Intern (M/F/D) – Greece",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Athens---Othonos/Oliver-Wyman---Consultant-Intern--M-F-D----Greece_R_358857-1",
+     "l": "Athens - Othonos"
+    },
+    {
+     "t": "Oliver Wyman - Consulting Intern (m/f/d) - Austria",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Vienna---Millennium/Oliver-Wyman---Intern-Consultant--m-f-d----Austria_R_366245-1",
+     "l": "Vienna - Millennium"
+    },
+    {
+     "t": "Oliver Wyman - Consulting Intern (m/f/d) - Germany",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Munich---Mllerstrasse/Oliver-Wyman---Consulting-Intern--m-f-d----Germany_R_366265-1",
+     "l": "5 Locations"
+    },
+    {
+     "t": "Oliver Wyman - Summer Internship 2027 - London",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/London---Baker/Oliver-Wyman---Summer-Internship-2027---London_R_363389-1",
+     "l": "London - Baker"
+    },
+    {
+     "t": "Oliver Wyman - IMEA Events Intern - Dubai",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Dubai---Media/Oliver-Wyman---IMEA-Events-Intern---Dubai_R_372584-1",
+     "l": "Dubai - Media"
+    },
+    {
+     "t": "Oliver Wyman - Data & Analytics Intern Analyst -  Amsterdam",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Amsterdam---Strawinskylaan-381/Oliver-Wyman---Data---Analytics-Intern-Analyst----Amsterdam_R_364450-2",
+     "l": "Amsterdam - Strawinskylaan 381"
+    },
+    {
+     "t": "Oliver Wyman - Consulting Internship - Analytics -  Spain",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Madrid---Castellana/Oliver-Wyman---Internship---Data---Analytics----Spain_R_323473-1",
+     "l": "Madrid - Castellana"
+    }
+   ]
   },
   {
    "firm": "Roland Berger",
@@ -231,7 +307,7 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 218,
+   "raw": 217,
    "matched": 5,
    "sample": [
     {
@@ -327,13 +403,13 @@
      "l": ""
     },
     {
-     "t": "EY Parthenon: Manager Financial Due Diligence - Servicios Financieros (Madrid)",
-     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Manager-Financial-Due-Diligence-Servicios-Financieros-%28Madrid%29-M-28003/1455194433/",
+     "t": "EY Parthenon: Consultor/a Valoraciones Sector Financiero",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Consultora-Valoraciones-Sector-Financiero-M-28003/1467391733/",
      "l": ""
     },
     {
-     "t": "EY Parthenon: Consultor/a Valoraciones Sector Financiero",
-     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Consultora-Valoraciones-Sector-Financiero-M-28003/1467391733/",
+     "t": "EY Parthenon: Manager Financial Due Diligence - Servicios Financieros (Madrid)",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Manager-Financial-Due-Diligence-Servicios-Financieros-%28Madrid%29-M-28003/1455194433/",
      "l": ""
     },
     {
@@ -362,13 +438,13 @@
      "l": ""
     },
     {
-     "t": "Manager - Financial Diligence - EY-Parthenon London",
-     "u": "https://careers.ey.com/ey/job/London-Manager-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1460694533/",
+     "t": "Assistant Director - Financial Diligence - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Assistant-Director-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1408296533/",
      "l": ""
     },
     {
-     "t": "Assistant Director - Financial Diligence - EY-Parthenon London",
-     "u": "https://careers.ey.com/ey/job/London-Assistant-Director-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1408296533/",
+     "t": "Manager - Financial Diligence - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Manager-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1460694533/",
      "l": ""
     },
     {
@@ -433,31 +509,41 @@
    "source": 0,
    "verified": false,
    "status": "ok",
-   "raw": 5,
+   "raw": 7,
    "matched": 0,
    "sample": [
+    {
+     "t": "View roles in Americas",
+     "u": "https://lek.tal.net/vx/lang-en-GB/mobile-0/system-42/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/",
+     "l": ""
+    },
+    {
+     "t": "View roles in Europe",
+     "u": "https://lek.tal.net/vx/lang-en-GB/mobile-0/system-42/appcentre-1/brand-2/candidate/jobboard/vacancy/1/adv/",
+     "l": ""
+    },
+    {
+     "t": "View roles in Asia",
+     "u": "https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-3/brand-2/candidate/jobboard/vacancy/5/adv/",
+     "l": ""
+    },
+    {
+     "t": "View roles in Australia",
+     "u": "https://lek.tal.net/vx/lang-en-GB/mobile-0/system-42/appcentre-4/brand-2/candidate/jobboard/vacancy/7/adv/",
+     "l": ""
+    },
+    {
+     "t": "View roles in the Middle East",
+     "u": "https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-middle_east/brand-2/xf-40310662594a/candidate/jobboard/vacancy/11/adv/",
+     "l": ""
+    },
     {
      "t": "View all openings in the Americas",
      "u": "https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/xf-f9ee24524658/candidate/jobboard/vacancy/3/adv/",
      "l": ""
     },
     {
-     "t": "View all openings in Europe",
-     "u": "https://lek.tal.net/vx/lang-en-GB/mobile-0/system-42/appcentre-1/brand-2/candidate/jobboard/vacancy/1/adv/",
-     "l": ""
-    },
-    {
-     "t": "View all openings in Asia-Pacific",
-     "u": "https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-3/brand-2/candidate/jobboard/vacancy/5/adv/",
-     "l": ""
-    },
-    {
-     "t": "View all openings in Australia",
-     "u": "https://lek.tal.net/vx/lang-en-GB/mobile-0/system-42/appcentre-4/brand-2/candidate/jobboard/vacancy/7/adv/",
-     "l": ""
-    },
-    {
-     "t": "View all openings in the Middle East",
+     "t": "View all openings in Middle East",
      "u": "https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-middle_east/brand-2/spa-1/candidate/jobboard/vacancy/11/adv/",
      "l": ""
     }
