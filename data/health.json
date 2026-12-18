@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:27Z",
+ "updated": "2026-12-18T16:45Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -219,86 +219,10 @@
    "type": "workday",
    "source": 0,
    "verified": false,
-   "status": "ok",
-   "raw": 40,
-   "matched": 9,
-   "sample": [
-    {
-     "t": "Oliver Wyman - Intern - Paris",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Paris---Euler/Oliver-Wyman---Intern---Paris_R_363855",
-     "l": "Paris - Euler"
-    },
-    {
-     "t": "Oliver Wyman - Intern - Operations – Paris (France)",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Paris---Euler/Oliver-Wyman---Intern---Operations---Paris--France-_R_295551",
-     "l": "Paris - Euler"
-    },
-    {
-     "t": "Oliver Wyman -Intern Consultant - Brussels (Belgium)",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Brussels---Herrmann-Debroux/Oliver-Wyman--Intern-Consultant---Brussels--Belgium-_R_365977-1",
-     "l": "Brussels - Herrmann Debroux"
-    },
-    {
-     "t": "OLIVER WYMAN - INTERN CONSULTANT – 2027  – NETHERLANDS",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Amsterdam---Strawinskylaan-410/OLIVER-WYMAN---INTERN-CONSULTANT---2027----NETHERLANDS_R_371974",
-     "l": "Amsterdam - Strawinskylaan 410"
-    },
-    {
-     "t": "Oliver Wyman – Actuarial Intern – Life",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Gurugram---Horizon/Oliver-Wyman---Actuarial-Intern---Life_R_303261-1",
-     "l": "Gurugram - Horizon"
-    },
-    {
-     "t": "2027 Oliver Wyman – Intern Consultant - Spanish speaker (m/f/d) – Madrid",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Madrid---Castellana/XMLNAME-2027-Oliver-Wyman---Intern-Consultant---Spanish-speaker--m-f-d----Madrid_R_363927-1",
-     "l": "Madrid - Castellana"
-    },
-    {
-     "t": "2027 Oliver Wyman – Intern Consultant - Portuguese speaker (m/f/d) – Madrid",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Madrid---Castellana/XMLNAME-2027-Oliver-Wyman---Intern-Consultant---Portuguese-speaker--m-f-d----Madrid_R_363928-1",
-     "l": "Madrid - Castellana"
-    },
-    {
-     "t": "Oliver Wyman – Consultant Intern (M/F/D) – Italy",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Milan---Broletto/Oliver-Wyman---Consultant-Intern--M-F-D----Italy_R_358729",
-     "l": "Milan - Broletto"
-    },
-    {
-     "t": "Oliver Wyman – Consultant Intern (M/F/D) – Greece",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Athens---Othonos/Oliver-Wyman---Consultant-Intern--M-F-D----Greece_R_358857-1",
-     "l": "Athens - Othonos"
-    },
-    {
-     "t": "Oliver Wyman - Consulting Intern (m/f/d) - Austria",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Vienna---Millennium/Oliver-Wyman---Intern-Consultant--m-f-d----Austria_R_366245-1",
-     "l": "Vienna - Millennium"
-    },
-    {
-     "t": "Oliver Wyman - Consulting Intern (m/f/d) - Germany",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Munich---Mllerstrasse/Oliver-Wyman---Consulting-Intern--m-f-d----Germany_R_366265-1",
-     "l": "5 Locations"
-    },
-    {
-     "t": "Oliver Wyman - Summer Internship 2027 - London",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/London---Baker/Oliver-Wyman---Summer-Internship-2027---London_R_363389-1",
-     "l": "London - Baker"
-    },
-    {
-     "t": "Oliver Wyman - IMEA Events Intern - Dubai",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Dubai---Media/Oliver-Wyman---IMEA-Events-Intern---Dubai_R_372584-1",
-     "l": "Dubai - Media"
-    },
-    {
-     "t": "Oliver Wyman - Data & Analytics Intern Analyst -  Amsterdam",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Amsterdam---Strawinskylaan-381/Oliver-Wyman---Data---Analytics-Intern-Analyst----Amsterdam_R_364450-2",
-     "l": "Amsterdam - Strawinskylaan 381"
-    },
-    {
-     "t": "Oliver Wyman - Consulting Internship - Analytics -  Spain",
-     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Madrid---Castellana/Oliver-Wyman---Internship---Data---Analytics----Spain_R_323473-1",
-     "l": "Madrid - Castellana"
-    }
-   ]
+   "status": "error",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/wday/cxs/mmc/MMC/jobs",
+   "raw": 0,
+   "matched": 0
   },
   {
    "firm": "Roland Berger",
@@ -307,9 +231,29 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 217,
+   "raw": 220,
    "matched": 5,
    "sample": [
+    {
+     "t": "Gap Year Program 2027 - 2028",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167911489",
+     "l": "Amsterdam, nl"
+    },
+    {
+     "t": "Team/Personal Assistant",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167862911",
+     "l": "Budapest, hu"
+    },
+    {
+     "t": "HR Operations Specialist",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167840413",
+     "l": "Kuala Lumpur, my"
+    },
+    {
+     "t": "Talent Development Specialist",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167825415",
+     "l": "Kuala Lumpur, my"
+    },
     {
      "t": "CNTR | AI Product Marketing Lead (all genders)",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000167713533",
@@ -364,26 +308,6 @@
      "t": "(Senior) Consultant/Project Manager Insurance (all genders)",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000167223461",
      "l": "Munich, de"
-    },
-    {
-     "t": "(Senior) Consultant/Project Manager Organizational Performance (all genders)",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167224069",
-     "l": "Munich, de"
-    },
-    {
-     "t": "(Junior) Consultant Zurich (all genders)",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167212430",
-     "l": "Zürich, ch"
-    },
-    {
-     "t": "Boost Your Consulting Skills: WiSo x Roland Berger",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166986023",
-     "l": "Cologne, de"
-    },
-    {
-     "t": "AI Campus Network: Goethe-Universität x Roland Berger",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000166935474",
-     "l": "Frankfurt am Main, de"
     }
    ]
   },
@@ -403,23 +327,23 @@
      "l": ""
     },
     {
-     "t": "EY Parthenon: Consultor/a Valoraciones Sector Financiero",
-     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Consultora-Valoraciones-Sector-Financiero-M-28003/1467391733/",
-     "l": ""
-    },
-    {
      "t": "EY Parthenon: Manager Financial Due Diligence - Servicios Financieros (Madrid)",
      "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Manager-Financial-Due-Diligence-Servicios-Financieros-%28Madrid%29-M-28003/1455194433/",
      "l": ""
     },
     {
-     "t": "EY Parthenon: Manager M&A sector Financiero",
-     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Manager-M&A-sector-Financiero-M-28020/1437136233/",
+     "t": "EY Parthenon: Consultor/a Valoraciones Sector Financiero",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Consultora-Valoraciones-Sector-Financiero-M-28003/1467391733/",
      "l": ""
     },
     {
      "t": "EY Parthenon: Consultor/a Senior Valoraciones RICS (Transaction Real Estate)",
      "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Consultora-Senior-Valoraciones-RICS-%28Transaction-Real-Estate%29-M-28003/1449981533/",
+     "l": ""
+    },
+    {
+     "t": "EY Parthenon: Manager M&A sector Financiero",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Manager-M&A-sector-Financiero-M-28020/1437136233/",
      "l": ""
     },
     {
@@ -560,6 +484,26 @@
    "matched": 2,
    "sample": [
     {
+     "t": "AI Product Manager",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4579?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "AI Engineer",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4578?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "AI Full-Stack Engineer",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4577?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "Group People Analytics Manager",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4574?c=simon-kucher",
+     "l": ""
+    },
+    {
      "t": "Group People Analytics Manager",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4573?c=simon-kucher",
      "l": ""
@@ -612,26 +556,6 @@
     {
      "t": "Senior Manager Digital Strategy & Transformation (m/w/d)",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4562?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Global Head IT Security",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4561?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Intern/Associate Consultant – Healthcare & Life Sciences (m/w/d)",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4517?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Associate Consultant (m/f/d) - Stage de césure",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4567?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Associate Consultant (m/f/d) - Stage de fin d'études",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4566?c=simon-kucher",
      "l": ""
     }
    ]
