@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:45Z",
+ "updated": "2026-12-19T00:23Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -142,6 +142,46 @@
      "l": ""
     },
     {
+     "t": "Prokura Portugal - Associate Consultant / Senior Consultant",
+     "u": "https://www.kearney.com/en-US/External/job/Lisbon/Prokura-Portugal---Associate-Consultant---Senior-Consultant_JR100732",
+     "l": ""
+    },
+    {
+     "t": "Consultant en stratégie Digital and Analytics H/F",
+     "u": "https://www.kearney.com/en-US/External/job/Paris-France/Consultant-en-stratgie-Digital-and-Analytics-H-F_JR100740",
+     "l": ""
+    },
+    {
+     "t": "KOS MAKE - Senior Process Analyst",
+     "u": "https://www.kearney.com/en-US/External/job/Milano-Italy/KOS-MAKE---Senior-Process-Analyst_JR100629",
+     "l": ""
+    },
+    {
+     "t": "Kearney Forward Deployed Engineer 2026",
+     "u": "https://www.kearney.com/en-US/External/job/Warsaw/Kearney-Forward-Deployed-Engineer-2026_JR100622",
+     "l": ""
+    },
+    {
+     "t": "Prokura Associate Consultant 2026",
+     "u": "https://www.kearney.com/en-US/External/job/Prokura-Germany/Prokura-Associate-Consultant-2026_JR100727",
+     "l": ""
+    },
+    {
+     "t": "Prokura Consultant 2026",
+     "u": "https://www.kearney.com/en-US/External/job/Prokura-Germany/Prokura-Consultant-2026_JR100730",
+     "l": ""
+    },
+    {
+     "t": "Senior Director,Kearney Activate-Prokura",
+     "u": "https://www.kearney.com/en-US/External/job/Activate---Dallas/Senior-Director-Kearney-Activate-Prokura_JR100791",
+     "l": ""
+    },
+    {
+     "t": "Prokura Project Manager Middle East",
+     "u": "https://www.kearney.com/en-US/External/job/Dubai/Prokura-Project-Manager-Middle-East_JR100626",
+     "l": ""
+    },
+    {
      "t": "Benefits manager",
      "u": "https://www.kearney.com/en-US/External/job/Chicago/Benefits-manager_JR100789",
      "l": ""
@@ -170,46 +210,6 @@
      "t": "Prokura Spain - Project Manager/Senior Project Manager",
      "u": "https://www.kearney.com/en-US/External/job/Madrid/Prokura-Spain---Project-Manager-Senior-Project-Manager_JR100721",
      "l": ""
-    },
-    {
-     "t": "Prokura France 2027 - Senior Consultant",
-     "u": "https://www.kearney.com/en-US/External/job/Paris-France/Prokura-France-2027---Senior-Consultant_JR100625",
-     "l": ""
-    },
-    {
-     "t": "Prokura Senior Director",
-     "u": "https://www.kearney.com/en-US/External/job/Paris-France/Prokura-Associate-Partner_JR100722",
-     "l": ""
-    },
-    {
-     "t": "2026 Kearney Consultant (Analyst - Manager) - MNL",
-     "u": "https://www.kearney.com/en-US/External/job/Manila/XMLNAME-2026-Kearney-Consultant--Analyst---Manager----MNL_JR100784",
-     "l": ""
-    },
-    {
-     "t": "Kearney Junior Analyst 2027 (MNL)",
-     "u": "https://www.kearney.com/en-US/External/job/Manila/Kearney-Junior-Analyst-2027--MNL-_JR100783",
-     "l": ""
-    },
-    {
-     "t": "2027 Kearney Senior Business Analyst",
-     "u": "https://www.kearney.com/en-US/External/job/Manila/XMLNAME-2027-Kearney-Senior-Business-Analyst_JR100782",
-     "l": ""
-    },
-    {
-     "t": "2027 - Student Analyst - Copenhagen",
-     "u": "https://www.kearney.com/en-US/External/job/Copenhagen/XMLNAME-2027---Student-Analyst---Copenhagen_JR100788",
-     "l": ""
-    },
-    {
-     "t": "Associate Consultant, Kearney Activate - Prokura",
-     "u": "https://www.kearney.com/en-US/External/job/Activate---Dallas/Associate-Consultant--Kearney-Activate---Prokura_JR100772-2",
-     "l": ""
-    },
-    {
-     "t": "Operations Manager- Source, Kearney Activate",
-     "u": "https://www.kearney.com/en-US/External/job/Mexico-City/Operations-Manager--Source--Kearney-Activate_JR100773",
-     "l": ""
     }
    ]
   },
@@ -231,9 +231,14 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 220,
+   "raw": 221,
    "matched": 5,
    "sample": [
+    {
+     "t": "Project Manager - Industrials",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167932842",
+     "l": "London, gb"
+    },
     {
      "t": "Gap Year Program 2027 - 2028",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000167911489",
@@ -303,11 +308,6 @@
      "t": "(Senior) Personal Assistant",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000167390815",
      "l": "Kuala Lumpur, my"
-    },
-    {
-     "t": "(Senior) Consultant/Project Manager Insurance (all genders)",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167223461",
-     "l": "Munich, de"
     }
    ]
   },
@@ -337,13 +337,13 @@
      "l": ""
     },
     {
-     "t": "EY Parthenon: Consultor/a Senior Valoraciones RICS (Transaction Real Estate)",
-     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Consultora-Senior-Valoraciones-RICS-%28Transaction-Real-Estate%29-M-28003/1449981533/",
+     "t": "EY Parthenon: Manager M&A sector Financiero",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Manager-M&A-sector-Financiero-M-28020/1437136233/",
      "l": ""
     },
     {
-     "t": "EY Parthenon: Manager M&A sector Financiero",
-     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Manager-M&A-sector-Financiero-M-28020/1437136233/",
+     "t": "EY Parthenon: Consultor/a Senior Valoraciones RICS (Transaction Real Estate)",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Consultora-Senior-Valoraciones-RICS-%28Transaction-Real-Estate%29-M-28003/1449981533/",
      "l": ""
     },
     {
@@ -362,13 +362,13 @@
      "l": ""
     },
     {
-     "t": "Assistant Director - Financial Diligence - EY-Parthenon London",
-     "u": "https://careers.ey.com/ey/job/London-Assistant-Director-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1408296533/",
+     "t": "Manager - Financial Diligence - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Manager-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1460694533/",
      "l": ""
     },
     {
-     "t": "Manager - Financial Diligence - EY-Parthenon London",
-     "u": "https://careers.ey.com/ey/job/London-Manager-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1460694533/",
+     "t": "Assistant Director - Financial Diligence - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Assistant-Director-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1408296533/",
      "l": ""
     },
     {
