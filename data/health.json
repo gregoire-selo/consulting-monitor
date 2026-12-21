@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:06Z",
+ "updated": "2026-12-21T00:22Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -317,10 +317,86 @@
    "type": "page",
    "source": 0,
    "verified": true,
-   "status": "error",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=Parthenon&locationsearch=Madrid (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.ey.com', port=443) at 0x7ff0e4220da0>, 'Connection to careers.ey.com timed out. (connect ti",
-   "raw": 0,
-   "matched": 0
+   "status": "ok",
+   "raw": 43,
+   "matched": 0,
+   "sample": [
+    {
+     "t": "EY Parthenon: Manager Restructuring Financiero (Madrid)",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Manager-Restructuring-Financiero-%28Madrid%29-M-28003/1433481933/",
+     "l": ""
+    },
+    {
+     "t": "EY Parthenon: Consultor/a Valoraciones Sector Financiero",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Consultora-Valoraciones-Sector-Financiero-M-28003/1467391733/",
+     "l": ""
+    },
+    {
+     "t": "EY Parthenon: Manager Financial Due Diligence - Servicios Financieros (Madrid)",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Manager-Financial-Due-Diligence-Servicios-Financieros-%28Madrid%29-M-28003/1455194433/",
+     "l": ""
+    },
+    {
+     "t": "EY Parthenon: Manager M&A sector Financiero",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Manager-M&A-sector-Financiero-M-28020/1437136233/",
+     "l": ""
+    },
+    {
+     "t": "EY Parthenon: Consultor/a Senior Valoraciones RICS (Transaction Real Estate)",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Consultora-Senior-Valoraciones-RICS-%28Transaction-Real-Estate%29-M-28003/1449981533/",
+     "l": ""
+    },
+    {
+     "t": "EY-P Global Data Officer",
+     "u": "https://careers.ey.com/ey/job/London-EY-P-Global-Data-Officer-SE1-2AF/1437534033/",
+     "l": ""
+    },
+    {
+     "t": "Assistant Director - Financial Diligence (TMT) - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Assistant-Director-Financial-Diligence-%28TMT%29-EY-Parthenon-London-SE1-2AF/1406877333/",
+     "l": ""
+    },
+    {
+     "t": "Assistant Director, Operational Due Diligence, Strategy and Execution, EY Parthenon",
+     "u": "https://careers.ey.com/ey/job/London-Assistant-Director%2C-Operational-Due-Diligence%2C-Strategy-and-Execution%2C-EY-Parthenon-SE1-2AF/1367443033/",
+     "l": ""
+    },
+    {
+     "t": "Manager - Financial Diligence - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Manager-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1460694533/",
+     "l": ""
+    },
+    {
+     "t": "Assistant Director - Financial Diligence - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Assistant-Director-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1408296533/",
+     "l": ""
+    },
+    {
+     "t": "Director - Financial Diligence (TMT) - EY-Parthenon",
+     "u": "https://careers.ey.com/ey/job/London-Director-Financial-Diligence-%28TMT%29-EY-Parthenon-SE1-2AF/1406879533/",
+     "l": ""
+    },
+    {
+     "t": "Manager - Tech - Strategy and Execution - EY Parthenon",
+     "u": "https://careers.ey.com/ey/job/London-Manager-Tech-Strategy-and-Execution-EY-Parthenon-SE1-2AF/1457698433/",
+     "l": ""
+    },
+    {
+     "t": "Assistant Director, Deal Management, Strategy and Execution, EY Parthenon",
+     "u": "https://careers.ey.com/ey/job/London-Assistant-Director%2C-Deal-Management%2C-Strategy-and-Execution%2C-EY-Parthenon-SE1-2AF/1370410033/",
+     "l": ""
+    },
+    {
+     "t": "Senior Consultant(Manager) - EY-Parthenon - Life Sciences Pricing and Market Access Strate",
+     "u": "https://careers.ey.com/ey/job/London-Senior-Consultant%28Manager%29-EY-Parthenon-Life-Sciences-Pricing-and-Market-Access-Strategy%2C-London-SE1-2AF/1441856633/",
+     "l": ""
+    },
+    {
+     "t": "Assistant Director, Supply Chain, Operational Strategy, EY Parthenon",
+     "u": "https://careers.ey.com/ey/job/London-Assistant-Director%2C-Supply-Chain%2C-Operational-Strategy%2C-EY-Parthenon-SE1-2AF/1366982833/",
+     "l": ""
+    }
+   ]
   },
   {
    "firm": "Strategy&",
@@ -501,10 +577,10 @@
    "type": "page",
    "source": 0,
    "verified": true,
-   "status": "empty",
+   "status": "error",
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers-adlittle.icims.com/jobs/search?ss=1&in_iframe=1\nCall log:\n  - navigating to \"https://careers-adlittle.icims.com/jobs/search?ss=1&in_iframe=1\", waiting until \"domcontentloaded\"\n",
    "raw": 0,
-   "matched": 0,
-   "sample": []
+   "matched": 0
   },
   {
    "firm": "Eleven Strategy",
@@ -743,9 +819,14 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 11,
-   "matched": 3,
+   "raw": 12,
+   "matched": 4,
    "sample": [
+    {
+     "t": "Strategy Consultant Internship - Sustainability... Sustainability Advisory · Paris",
+     "u": "https://indefi.teamtailor.com/jobs/8579563-strategy-consultant-internship-sustainability-advisory-paris-f-h-juillet-2027",
+     "l": ""
+    },
     {
      "t": "Senior Strategy Consultant - Private Equity - L... Private Equity Advisory · Lyon",
      "u": "https://indefi.teamtailor.com/jobs/8867642-senior-strategy-consultant-private-equity-lyon-f-h",
