@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:39Z",
+ "updated": "2026-12-22T17:57Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -81,12 +81,17 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 8,
+   "raw": 10,
    "matched": 0,
    "sample": [
     {
      "t": "Associate Consultant Management Consulting Permanent Full-Time Abu Dhabi Amsterdam Athens ",
      "u": "https://www.bain.com/careers/find-a-role/position/?jobid=10397",
+     "l": ""
+    },
+    {
+     "t": "Associate Consultant Intern Management Consulting Temporary Full-Time Abu Dhabi Amsterdam ",
+     "u": "https://www.bain.com/careers/find-a-role/position/?jobid=10403",
      "l": ""
     },
     {
@@ -97,6 +102,11 @@
     {
      "t": "Senior Manager Management Consulting Permanent Full-Time Abu Dhabi Amsterdam Athens Atlant",
      "u": "https://www.bain.com/careers/find-a-role/position/?jobid=10439",
+     "l": ""
+    },
+    {
+     "t": "Summer Associate Management Consulting Intern (Full-Time) Amsterdam Athens Atlanta Austin ",
+     "u": "https://www.bain.com/careers/find-a-role/position/?jobid=10463",
      "l": ""
     },
     {
@@ -219,10 +229,86 @@
    "type": "workday",
    "source": 0,
    "verified": false,
-   "status": "error",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/wday/cxs/mmc/MMC/jobs",
-   "raw": 0,
-   "matched": 0
+   "status": "ok",
+   "raw": 40,
+   "matched": 9,
+   "sample": [
+    {
+     "t": "Oliver Wyman - Intern - Paris",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Paris---Euler/Oliver-Wyman---Intern---Paris_R_363855",
+     "l": "Paris - Euler"
+    },
+    {
+     "t": "Oliver Wyman - Intern - Operations – Paris (France)",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Paris---Euler/Oliver-Wyman---Intern---Operations---Paris--France-_R_295551",
+     "l": "Paris - Euler"
+    },
+    {
+     "t": "Oliver Wyman -Intern Consultant - Brussels (Belgium)",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Brussels---Herrmann-Debroux/Oliver-Wyman--Intern-Consultant---Brussels--Belgium-_R_365977-1",
+     "l": "Brussels - Herrmann Debroux"
+    },
+    {
+     "t": "OLIVER WYMAN - INTERN CONSULTANT – 2027  – NETHERLANDS",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Amsterdam---Strawinskylaan-410/OLIVER-WYMAN---INTERN-CONSULTANT---2027----NETHERLANDS_R_371974",
+     "l": "Amsterdam - Strawinskylaan 410"
+    },
+    {
+     "t": "Oliver Wyman – Actuarial Intern – Life",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Gurugram---Horizon/Oliver-Wyman---Actuarial-Intern---Life_R_303261-1",
+     "l": "Gurugram - Horizon"
+    },
+    {
+     "t": "2027 Oliver Wyman – Intern Consultant - Spanish speaker (m/f/d) – Madrid",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Madrid---Castellana/XMLNAME-2027-Oliver-Wyman---Intern-Consultant---Spanish-speaker--m-f-d----Madrid_R_363927-1",
+     "l": "Madrid - Castellana"
+    },
+    {
+     "t": "2027 Oliver Wyman – Intern Consultant - Portuguese speaker (m/f/d) – Madrid",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Madrid---Castellana/XMLNAME-2027-Oliver-Wyman---Intern-Consultant---Portuguese-speaker--m-f-d----Madrid_R_363928-1",
+     "l": "Madrid - Castellana"
+    },
+    {
+     "t": "Oliver Wyman – Consultant Intern (M/F/D) – Italy",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Milan---Broletto/Oliver-Wyman---Consultant-Intern--M-F-D----Italy_R_358729",
+     "l": "Milan - Broletto"
+    },
+    {
+     "t": "Oliver Wyman – Consultant Intern (M/F/D) – Greece",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Athens---Othonos/Oliver-Wyman---Consultant-Intern--M-F-D----Greece_R_358857-1",
+     "l": "Athens - Othonos"
+    },
+    {
+     "t": "Oliver Wyman - Consulting Intern (m/f/d) - Austria",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Vienna---Millennium/Oliver-Wyman---Intern-Consultant--m-f-d----Austria_R_366245-1",
+     "l": "Vienna - Millennium"
+    },
+    {
+     "t": "Oliver Wyman - Consulting Intern (m/f/d) - Germany",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Munich---Mllerstrasse/Oliver-Wyman---Consulting-Intern--m-f-d----Germany_R_366265-1",
+     "l": "5 Locations"
+    },
+    {
+     "t": "Oliver Wyman - Summer Internship 2027 - London",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/London---Baker/Oliver-Wyman---Summer-Internship-2027---London_R_363389-1",
+     "l": "London - Baker"
+    },
+    {
+     "t": "Oliver Wyman - IMEA Events Intern - Dubai",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Dubai---Media/Oliver-Wyman---IMEA-Events-Intern---Dubai_R_372584-1",
+     "l": "Dubai - Media"
+    },
+    {
+     "t": "Oliver Wyman - Data & Analytics Intern Analyst -  Amsterdam",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Amsterdam---Strawinskylaan-381/Oliver-Wyman---Data---Analytics-Intern-Analyst----Amsterdam_R_364450-2",
+     "l": "Amsterdam - Strawinskylaan 381"
+    },
+    {
+     "t": "Oliver Wyman - Consulting Internship - Analytics -  Spain",
+     "u": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Madrid---Castellana/Oliver-Wyman---Internship---Data---Analytics----Spain_R_323473-1",
+     "l": "Madrid - Castellana"
+    }
+   ]
   },
   {
    "firm": "Roland Berger",
@@ -231,9 +317,29 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 220,
+   "raw": 215,
    "matched": 5,
    "sample": [
+    {
+     "t": "Stage 2A Polytechnique - Consultant(e) Stagiaire (F/H) - 2027",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000168529685",
+     "l": "Paris, fr"
+    },
+    {
+     "t": "Case Workshop: HBK x Roland Berger",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000168499149",
+     "l": "Hamburg, de"
+    },
+    {
+     "t": "HERizon Recruiting-Event",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000168488070",
+     "l": "Munich, de"
+    },
+    {
+     "t": "(Junior) Office Coordinator – Full-time | On-site | Immediate start | Open to different le",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000168472641",
+     "l": "Bucharest, ro"
+    },
     {
      "t": "Project Manager - Industrials",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000167932842",
@@ -288,26 +394,6 @@
      "t": "CNTR | Senior Infrastructure & Security Engineer (all genders)",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000167699368",
      "l": "Frankfurt am Main, de"
-    },
-    {
-     "t": "CNTR | Technical Project Manager (all genders)",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167697949",
-     "l": "Frankfurt am Main, de"
-    },
-    {
-     "t": "CNTR | Product Designer (all genders)",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167690878",
-     "l": "Frankfurt am Main, de"
-    },
-    {
-     "t": "CNTR | Product Owner (all genders)",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167690458",
-     "l": "Frankfurt am Main, de"
-    },
-    {
-     "t": "(Senior) Personal Assistant",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167390815",
-     "l": "Kuala Lumpur, my"
     }
    ]
   },
@@ -317,10 +403,86 @@
    "type": "page",
    "source": 0,
    "verified": true,
-   "status": "error",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=Parthenon&locationsearch=Madrid (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.ey.com', port=443) at 0x7f87257e02c0>, 'Connection to careers.ey.com timed out. (connect ti",
-   "raw": 0,
-   "matched": 0
+   "status": "ok",
+   "raw": 43,
+   "matched": 0,
+   "sample": [
+    {
+     "t": "EY Parthenon: Manager Restructuring Financiero (Madrid)",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Manager-Restructuring-Financiero-%28Madrid%29-M-28003/1433481933/",
+     "l": ""
+    },
+    {
+     "t": "EY Parthenon: Manager Financial Due Diligence - Servicios Financieros (Madrid)",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Manager-Financial-Due-Diligence-Servicios-Financieros-%28Madrid%29-M-28003/1455194433/",
+     "l": ""
+    },
+    {
+     "t": "EY Parthenon: Consultor/a Valoraciones Sector Financiero",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Consultora-Valoraciones-Sector-Financiero-M-28003/1467391733/",
+     "l": ""
+    },
+    {
+     "t": "EY Parthenon: Manager M&A sector Financiero",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Manager-M&A-sector-Financiero-M-28020/1437136233/",
+     "l": ""
+    },
+    {
+     "t": "EY Parthenon: Consultor/a Senior Valoraciones RICS (Transaction Real Estate)",
+     "u": "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Consultora-Senior-Valoraciones-RICS-%28Transaction-Real-Estate%29-M-28003/1449981533/",
+     "l": ""
+    },
+    {
+     "t": "EY-P Global Data Officer",
+     "u": "https://careers.ey.com/ey/job/London-EY-P-Global-Data-Officer-SE1-2AF/1437534033/",
+     "l": ""
+    },
+    {
+     "t": "Assistant Director - Financial Diligence (TMT) - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Assistant-Director-Financial-Diligence-%28TMT%29-EY-Parthenon-London-SE1-2AF/1406877333/",
+     "l": ""
+    },
+    {
+     "t": "Assistant Director, Operational Due Diligence, Strategy and Execution, EY Parthenon",
+     "u": "https://careers.ey.com/ey/job/London-Assistant-Director%2C-Operational-Due-Diligence%2C-Strategy-and-Execution%2C-EY-Parthenon-SE1-2AF/1367443033/",
+     "l": ""
+    },
+    {
+     "t": "Manager - Financial Diligence - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Manager-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1460694533/",
+     "l": ""
+    },
+    {
+     "t": "Assistant Director - Financial Diligence - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Assistant-Director-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1408296533/",
+     "l": ""
+    },
+    {
+     "t": "Director - Financial Diligence (TMT) - EY-Parthenon",
+     "u": "https://careers.ey.com/ey/job/London-Director-Financial-Diligence-%28TMT%29-EY-Parthenon-SE1-2AF/1406879533/",
+     "l": ""
+    },
+    {
+     "t": "Manager - Tech - Strategy and Execution - EY Parthenon",
+     "u": "https://careers.ey.com/ey/job/London-Manager-Tech-Strategy-and-Execution-EY-Parthenon-SE1-2AF/1457698433/",
+     "l": ""
+    },
+    {
+     "t": "Assistant Director, Deal Management, Strategy and Execution, EY Parthenon",
+     "u": "https://careers.ey.com/ey/job/London-Assistant-Director%2C-Deal-Management%2C-Strategy-and-Execution%2C-EY-Parthenon-SE1-2AF/1370410033/",
+     "l": ""
+    },
+    {
+     "t": "Senior Consultant(Manager) - EY-Parthenon - Life Sciences Pricing and Market Access Strate",
+     "u": "https://careers.ey.com/ey/job/London-Senior-Consultant%28Manager%29-EY-Parthenon-Life-Sciences-Pricing-and-Market-Access-Strategy%2C-London-SE1-2AF/1441856633/",
+     "l": ""
+    },
+    {
+     "t": "Assistant Director, Supply Chain, Operational Strategy, EY Parthenon",
+     "u": "https://careers.ey.com/ey/job/London-Assistant-Director%2C-Supply-Chain%2C-Operational-Strategy%2C-EY-Parthenon-SE1-2AF/1366982833/",
+     "l": ""
+    }
+   ]
   },
   {
    "firm": "Strategy&",
@@ -408,6 +570,16 @@
    "matched": 2,
    "sample": [
     {
+     "t": "Consultant (m/f/d) - Financial Services",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4581?c=simon-kucher",
+     "l": ""
+    },
+    {
+     "t": "Intern/Associate Consultant (m/f/d)",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4580?c=simon-kucher",
+     "l": ""
+    },
+    {
      "t": "28卒新卒採用 戦略コンサルタント",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4114?c=simon-kucher",
      "l": ""
@@ -470,16 +642,6 @@
     {
      "t": "Praktikant Office Management - Empfang (m/w/d)",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4565?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Senior Manager",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4564?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Global Head IT Security (m/w/d)",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4563?c=simon-kucher",
      "l": ""
     }
    ]

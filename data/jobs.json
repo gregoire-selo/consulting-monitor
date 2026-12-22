@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:39Z",
+ "updated": "2026-12-22T17:57Z",
  "jobs": {
   "81dc7b1f5607": {
    "id": "81dc7b1f5607",
@@ -15,7 +15,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-18T00:27Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "8576edf0b9a6": {
@@ -32,7 +32,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-18T00:27Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "f920c61087a7": {
@@ -49,7 +49,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-18T00:27Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "7ce12a49946b": {
@@ -66,7 +66,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-18T00:27Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "49e035f5b5f8": {
@@ -83,7 +83,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-18T00:27Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "cdbcd4b1a6e8": {
@@ -100,7 +100,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-18T00:27Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "62a498bbd74b": {
@@ -117,7 +117,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-18T00:27Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "52587193b998": {
@@ -135,7 +135,8 @@
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
    "last_seen": "2026-12-22T02:39Z",
-   "active": true
+   "active": false,
+   "closed_seen": "2026-12-22T17:57Z"
   },
   "76e5e51c1587": {
    "id": "76e5e51c1587",
@@ -151,7 +152,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-22T02:39Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "5f9264477e32": {
@@ -220,7 +221,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-22T02:39Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "745965efef82": {
@@ -237,7 +238,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-22T02:39Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "abca647e2b6e": {
@@ -270,7 +271,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-22T02:39Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "3ad21159cd96": {
@@ -287,7 +288,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-22T02:39Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "7fc10e8d1bd7": {
@@ -304,7 +305,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-22T02:39Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "cbe32eaf5e80": {
@@ -321,7 +322,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-03T20:13Z",
-   "last_seen": "2026-12-22T02:39Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "ee85a8c5c03b": {
@@ -410,7 +411,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-04T19:43Z",
-   "last_seen": "2026-12-22T02:39Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "58d4ee5e3911": {
@@ -427,7 +428,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-04T19:43Z",
-   "last_seen": "2026-12-22T02:39Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "c4620be4b745": {
@@ -552,7 +553,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-24T05:18Z",
-   "last_seen": "2026-12-22T02:39Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "223d6455632d": {
@@ -569,7 +570,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-11-24T21:07Z",
-   "last_seen": "2026-12-22T02:39Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "ebae564ebbef": {
@@ -604,7 +605,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-12-02T08:54Z",
-   "last_seen": "2026-12-22T02:39Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "805aea6b1253": {
@@ -621,7 +622,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-12-16T20:16Z",
-   "last_seen": "2026-12-22T02:39Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "e46d176b7402": {
@@ -638,7 +639,7 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-12-16T20:16Z",
-   "last_seen": "2026-12-22T02:39Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "cd5c0aecd647": {
@@ -651,11 +652,11 @@
    "cities": [
     "Madrid"
    ],
-   "posted": "2026-12-17",
+   "posted": "2026-12-16",
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-12-18T00:27Z",
-   "last_seen": "2026-12-18T00:27Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "9d75c084a733": {
@@ -668,11 +669,11 @@
    "cities": [
     "Paris"
    ],
-   "posted": "2026-12-09",
+   "posted": "2026-12-08",
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-12-18T00:27Z",
-   "last_seen": "2026-12-18T00:27Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   },
   "6d67bbd8917f": {
@@ -689,7 +690,24 @@
    "deadline": "",
    "details_checked": true,
    "first_seen": "2026-12-21T00:22Z",
-   "last_seen": "2026-12-22T02:39Z",
+   "last_seen": "2026-12-22T17:57Z",
+   "active": true
+  },
+  "29e1713c1c58": {
+   "id": "29e1713c1c58",
+   "firm": "Roland Berger",
+   "tier": 2,
+   "title": "Stage 2A Polytechnique - Consultant(e) Stagiaire (F/H) - 2027",
+   "url": "https://jobs.smartrecruiters.com/rolandberger/744000168529685",
+   "location": "Paris, fr",
+   "cities": [
+    "Paris"
+   ],
+   "posted": "2026-12-22",
+   "deadline": "2027-01-15",
+   "details_checked": true,
+   "first_seen": "2026-12-22T17:57Z",
+   "last_seen": "2026-12-22T17:57Z",
    "active": true
   }
  }
