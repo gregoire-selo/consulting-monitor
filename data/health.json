@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:17Z",
+ "updated": "2026-12-23T17:52Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -23,6 +23,16 @@
    "matched": 2,
    "sample": [
     {
+     "t": "Global Strategic Alliances Intern",
+     "u": "https://careers.bcg.com/global/en/job/64799/Global-Strategic-Alliances-Intern",
+     "l": ""
+    },
+    {
+     "t": "People & Organization Intern",
+     "u": "https://careers.bcg.com/global/en/job/70574/People-Organization-Intern",
+     "l": ""
+    },
+    {
      "t": "Intern, Türkiye",
      "u": "https://careers.bcg.com/global/en/job/59759/Intern-Türkiye",
      "l": ""
@@ -43,18 +53,8 @@
      "l": ""
     },
     {
-     "t": "Global Strategic Alliances Intern",
-     "u": "https://careers.bcg.com/global/en/job/64799/Global-Strategic-Alliances-Intern",
-     "l": ""
-    },
-    {
      "t": "Delivery AI Science Intern",
      "u": "https://careers.bcg.com/global/en/job/56428/Delivery-AI-Science-Intern",
-     "l": ""
-    },
-    {
-     "t": "People & Organization Intern",
-     "u": "https://careers.bcg.com/global/en/job/70574/People-Organization-Intern",
      "l": ""
     },
     {
@@ -231,9 +231,14 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 215,
+   "raw": 212,
    "matched": 5,
    "sample": [
+    {
+     "t": "180 Degrees Consulting x Roland Berger | Elevator Case Workshop",
+     "u": "https://jobs.smartrecruiters.com/rolandberger/744000168705499",
+     "l": "Vienna, at"
+    },
     {
      "t": "Stage 2A Polytechnique - Consultant(e) Stagiaire (F/H) - 2027",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000168529685",
@@ -302,11 +307,6 @@
     {
      "t": "CNTR | Senior Backend Engineer - Python (all genders)",
      "u": "https://jobs.smartrecruiters.com/rolandberger/744000167699878",
-     "l": "Frankfurt am Main, de"
-    },
-    {
-     "t": "CNTR | Senior Infrastructure & Security Engineer (all genders)",
-     "u": "https://jobs.smartrecruiters.com/rolandberger/744000167699368",
      "l": "Frankfurt am Main, de"
     }
    ]
@@ -484,6 +484,11 @@
    "matched": 2,
    "sample": [
     {
+     "t": "Manager",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4582?c=simon-kucher",
+     "l": ""
+    },
+    {
      "t": "Consultant (m/f/d) - Financial Services",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4581?c=simon-kucher",
      "l": ""
@@ -551,11 +556,6 @@
     {
      "t": "Associate Consultant 2027",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4530?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Praktikant Office Management - Empfang (m/w/d)",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4565?c=simon-kucher",
      "l": ""
     }
    ]
