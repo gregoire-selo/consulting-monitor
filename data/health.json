@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:23Z",
+ "updated": "2026-12-24T17:41Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -120,8 +120,8 @@
      "l": ""
     },
     {
-     "t": "Accountant, International Tax Finance Permanent Full-Time Zurich APPLY",
-     "u": "https://www.bain.com/careers/find-a-role/position/?jobid=113360",
+     "t": "Accountant, International Tax Finance Permanent Full-Time Jakarta APPLY",
+     "u": "https://www.bain.com/careers/find-a-role/position/?jobid=113447",
      "l": ""
     }
    ]
@@ -362,13 +362,13 @@
      "l": ""
     },
     {
-     "t": "Manager - Financial Diligence - EY-Parthenon London",
-     "u": "https://careers.ey.com/ey/job/London-Manager-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1460694533/",
+     "t": "Assistant Director - Financial Diligence - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Assistant-Director-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1408296533/",
      "l": ""
     },
     {
-     "t": "Assistant Director - Financial Diligence - EY-Parthenon London",
-     "u": "https://careers.ey.com/ey/job/London-Assistant-Director-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1408296533/",
+     "t": "Manager - Financial Diligence - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Manager-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1460694533/",
      "l": ""
     },
     {
@@ -404,10 +404,10 @@
    "type": "page",
    "source": 0,
    "verified": false,
-   "status": "empty",
+   "status": "error",
+   "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.pwc.co.uk/careers/student-careers/search.html?q=strategy%26\", waiting until \"domcontentloaded\"\n",
    "raw": 0,
-   "matched": 0,
-   "sample": []
+   "matched": 0
   },
   {
    "firm": "Monitor Deloitte",
