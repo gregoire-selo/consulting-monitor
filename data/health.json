@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:57Z",
+ "updated": "2026-12-28T21:27Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -23,16 +23,6 @@
    "matched": 2,
    "sample": [
     {
-     "t": "Global Strategic Alliances Intern",
-     "u": "https://careers.bcg.com/global/en/job/64799/Global-Strategic-Alliances-Intern",
-     "l": ""
-    },
-    {
-     "t": "People & Organization Intern",
-     "u": "https://careers.bcg.com/global/en/job/70574/People-Organization-Intern",
-     "l": ""
-    },
-    {
      "t": "Intern, Türkiye",
      "u": "https://careers.bcg.com/global/en/job/59759/Intern-Türkiye",
      "l": ""
@@ -53,8 +43,18 @@
      "l": ""
     },
     {
+     "t": "Global Strategic Alliances Intern",
+     "u": "https://careers.bcg.com/global/en/job/64799/Global-Strategic-Alliances-Intern",
+     "l": ""
+    },
+    {
      "t": "Delivery AI Science Intern",
      "u": "https://careers.bcg.com/global/en/job/56428/Delivery-AI-Science-Intern",
+     "l": ""
+    },
+    {
+     "t": "People & Organization Intern",
+     "u": "https://careers.bcg.com/global/en/job/70574/People-Organization-Intern",
      "l": ""
     },
     {
@@ -484,6 +484,11 @@
    "matched": 2,
    "sample": [
     {
+     "t": "Senior Manager, Procurement – Knowledge Services",
+     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4583?c=simon-kucher",
+     "l": ""
+    },
+    {
      "t": "Manager",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4582?c=simon-kucher",
      "l": ""
@@ -551,11 +556,6 @@
     {
      "t": "Campus Recruiter (Contract)",
      "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4568?c=simon-kucher",
-     "l": ""
-    },
-    {
-     "t": "Associate Consultant 2027",
-     "u": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4530?c=simon-kucher",
      "l": ""
     }
    ]
