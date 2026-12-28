@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:21Z",
+ "updated": "2026-12-28T00:57Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -23,6 +23,16 @@
    "matched": 2,
    "sample": [
     {
+     "t": "Global Strategic Alliances Intern",
+     "u": "https://careers.bcg.com/global/en/job/64799/Global-Strategic-Alliances-Intern",
+     "l": ""
+    },
+    {
+     "t": "People & Organization Intern",
+     "u": "https://careers.bcg.com/global/en/job/70574/People-Organization-Intern",
+     "l": ""
+    },
+    {
      "t": "Intern, Türkiye",
      "u": "https://careers.bcg.com/global/en/job/59759/Intern-Türkiye",
      "l": ""
@@ -43,18 +53,8 @@
      "l": ""
     },
     {
-     "t": "Global Strategic Alliances Intern",
-     "u": "https://careers.bcg.com/global/en/job/64799/Global-Strategic-Alliances-Intern",
-     "l": ""
-    },
-    {
      "t": "Delivery AI Science Intern",
      "u": "https://careers.bcg.com/global/en/job/56428/Delivery-AI-Science-Intern",
-     "l": ""
-    },
-    {
-     "t": "People & Organization Intern",
-     "u": "https://careers.bcg.com/global/en/job/70574/People-Organization-Intern",
      "l": ""
     },
     {
@@ -362,13 +362,13 @@
      "l": ""
     },
     {
-     "t": "Manager - Financial Diligence - EY-Parthenon London",
-     "u": "https://careers.ey.com/ey/job/London-Manager-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1460694533/",
+     "t": "Assistant Director - Financial Diligence - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Assistant-Director-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1408296533/",
      "l": ""
     },
     {
-     "t": "Assistant Director - Financial Diligence - EY-Parthenon London",
-     "u": "https://careers.ey.com/ey/job/London-Assistant-Director-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1408296533/",
+     "t": "Manager - Financial Diligence - EY-Parthenon London",
+     "u": "https://careers.ey.com/ey/job/London-Manager-Financial-Diligence-EY-Parthenon-London-SE1-2AF/1460694533/",
      "l": ""
     },
     {
