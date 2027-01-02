@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:50Z",
+ "updated": "2027-01-02T01:56Z",
  "sources": [
   {
    "firm": "McKinsey",
@@ -318,7 +318,7 @@
    "source": 0,
    "verified": true,
    "status": "ok",
-   "raw": 43,
+   "raw": 42,
    "matched": 0,
    "sample": [
     {
@@ -392,8 +392,8 @@
      "l": ""
     },
     {
-     "t": "Assistant Director, Cost Transformation/Operational Restructuring, Operational Strategy EY",
-     "u": "https://careers.ey.com/ey/job/London-Assistant-Director%2C-Cost-TransformationOperational-Restructuring%2C-Operational-Strategy-EY-Parthenon-SE1-2AF/1366977633/",
+     "t": "IT Manager - Deal Technology, Strategy and Execution - Financial Services, London",
+     "u": "https://careers.ey.com/ey/job/London-IT-Manager-Deal-Technology%2C-Strategy-and-Execution-Financial-Services%2C-London-E14-5EY/1453045833/",
      "l": ""
     }
    ]
